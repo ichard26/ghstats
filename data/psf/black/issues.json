@@ -66020,6 +66020,56 @@
       "created_by": "cansentay",
       "closed_at": null,
       "closed_by": null
+    },
+    {
+      "number": 5768,
+      "title": "Fix parsing of starred expressions in subscripts",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-11-29T02:50:15+00:00",
+      "created_by": "ayoushbirjani4-spec",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5769,
+      "title": "blackd-format formats .pyi files using regular Python style by default",
+      "labels": [],
+      "is_pr": false,
+      "created_at": "2026-11-29T08:51:26+00:00",
+      "created_by": "dongyikuan919",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5770,
+      "title": "Fix blackd-format mode selection for stub files",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-11-29T09:10:04+00:00",
+      "created_by": "dongyikuan919",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5771,
+      "title": "Infer pyi mode from .pyi filenames in blackd-format",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-11-29T16:55:35+00:00",
+      "created_by": "adityajai119",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5772,
+      "title": "Fix nested .gitignore negation re-including an ancestor-excluded path",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-11-29T17:53:27+00:00",
+      "created_by": "adityajai119",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -66027,7 +66077,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-11-28T21:59:36+00:00",
+    "last_updated": "2026-11-29T21:59:23+00:00",
     "version": 1
   }
 }

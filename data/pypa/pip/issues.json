@@ -178775,6 +178775,28 @@
       "created_by": "tony1233200",
       "closed_at": "2026-11-27T19:04:00+00:00",
       "closed_by": null
+    },
+    {
+      "number": 14469,
+      "title": "Fix requirements-file hint for line continuations without a space before \\",
+      "labels": [
+        "resolution: AI policy"
+      ],
+      "is_pr": true,
+      "created_at": "2026-11-29T08:27:19+00:00",
+      "created_by": "Sakibpedia",
+      "closed_at": "2026-11-29T12:13:39+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 14470,
+      "title": "Self version check regressions from #14217: ZIP import, PEP 668 guard, invalid local version",
+      "labels": [],
+      "is_pr": false,
+      "created_at": "2026-11-29T21:05:48+00:00",
+      "created_by": "iceteaSA",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -178782,7 +178804,7 @@
       "owner": "pypa",
       "name": "pip"
     },
-    "last_updated": "2026-11-28T21:59:39+00:00",
+    "last_updated": "2026-11-29T21:59:28+00:00",
     "version": 1
   }
 }
