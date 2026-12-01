@@ -178791,11 +178791,97 @@
     {
       "number": 14470,
       "title": "Self version check regressions from #14217: ZIP import, PEP 668 guard, invalid local version",
-      "labels": [],
+      "labels": [
+        "type: bug"
+      ],
       "is_pr": false,
       "created_at": "2026-11-29T21:05:48+00:00",
       "created_by": "iceteaSA",
       "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14471,
+      "title": "Update build-project/pylock.toml",
+      "labels": [
+        "skip PR template check"
+      ],
+      "is_pr": true,
+      "created_at": "2026-11-30T05:06:02+00:00",
+      "created_by": "github-actions[bot]",
+      "closed_at": "2026-11-30T06:16:50+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 14472,
+      "title": "Skip pip zipapp version checks in externally managed environments",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-11-30T05:21:57+00:00",
+      "created_by": "notatallshaw",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14473,
+      "title": "Defer reading the installed pip version until a remote version is known",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-11-30T05:23:08+00:00",
+      "created_by": "notatallshaw",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14474,
+      "title": "Honor installer metadata when pip runs as a module from a ZIP archive",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-11-30T05:24:21+00:00",
+      "created_by": "notatallshaw",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14475,
+      "title": "Parse link hashes only from the URL fragment",
+      "labels": [
+        "resolution: AI policy"
+      ],
+      "is_pr": true,
+      "created_at": "2026-11-30T10:38:46+00:00",
+      "created_by": "rjrajput-web3",
+      "closed_at": "2026-11-30T10:45:09+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 14476,
+      "title": "Preserve the requirements-file hint for continued lines",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-11-30T10:57:36+00:00",
+      "created_by": "tamaki0575-cloud",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14477,
+      "title": "Cap decompressed size when reading wheel METADATA and WHEEL files",
+      "labels": [
+        "resolution: AI policy"
+      ],
+      "is_pr": true,
+      "created_at": "2026-11-30T11:06:45+00:00",
+      "created_by": "rjrajput-web3",
+      "closed_at": "2026-11-30T12:04:25+00:00",
       "closed_by": null
     }
   ],
@@ -178804,7 +178890,7 @@
       "owner": "pypa",
       "name": "pip"
     },
-    "last_updated": "2026-11-29T21:59:28+00:00",
+    "last_updated": "2026-12-01T05:22:48+00:00",
     "version": 1
   }
 }
