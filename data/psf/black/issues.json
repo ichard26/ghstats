@@ -43062,8 +43062,8 @@
       "is_pr": false,
       "created_at": "2023-04-14T17:43:18+00:00",
       "created_by": "tconbeer",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-01T21:10:53+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 3648,
@@ -56042,8 +56042,8 @@
       "is_pr": false,
       "created_at": "2025-10-02T18:56:09+00:00",
       "created_by": "asottile",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-01T19:35:39+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 4772,
@@ -65283,8 +65283,8 @@
       "is_pr": false,
       "created_at": "2026-11-13T14:09:14+00:00",
       "created_by": "hakarrr",
-      "closed_at": "2026-11-30T14:22:29+00:00",
-      "closed_by": "hakarrr"
+      "closed_at": null,
+      "closed_by": null
     },
     {
       "number": 5692,
@@ -65573,7 +65573,7 @@
       "is_pr": true,
       "created_at": "2026-11-20T23:28:47+00:00",
       "created_by": "joyhsia",
-      "closed_at": null,
+      "closed_at": "2026-12-01T19:35:18+00:00",
       "closed_by": null
     },
     {
@@ -65585,8 +65585,8 @@
       "is_pr": false,
       "created_at": "2026-11-21T00:11:51+00:00",
       "created_by": "swastiktawate",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-01T21:26:08+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 5722,
@@ -65595,7 +65595,7 @@
       "is_pr": true,
       "created_at": "2026-11-21T00:40:54+00:00",
       "created_by": "Ganesh1729-ui",
-      "closed_at": null,
+      "closed_at": "2026-12-01T21:26:08+00:00",
       "closed_by": null
     },
     {
@@ -65729,7 +65729,7 @@
       "is_pr": true,
       "created_at": "2026-11-23T20:23:17+00:00",
       "created_by": "oriya-peretz",
-      "closed_at": null,
+      "closed_at": "2026-12-01T21:10:51+00:00",
       "closed_by": null
     },
     {
@@ -65822,7 +65822,7 @@
       "is_pr": true,
       "created_at": "2026-11-25T04:27:50+00:00",
       "created_by": "xixi-box",
-      "closed_at": null,
+      "closed_at": "2026-12-01T21:59:51+00:00",
       "closed_by": null
     },
     {
@@ -65846,7 +65846,7 @@
       "is_pr": true,
       "created_at": "2026-11-25T06:32:30+00:00",
       "created_by": "dependabot[bot]",
-      "closed_at": null,
+      "closed_at": "2026-12-01T19:56:07+00:00",
       "closed_by": null
     },
     {
@@ -65866,7 +65866,7 @@
       "is_pr": true,
       "created_at": "2026-11-25T17:10:54+00:00",
       "created_by": "draarivpatel-ui",
-      "closed_at": null,
+      "closed_at": "2026-12-01T21:26:06+00:00",
       "closed_by": null
     },
     {
@@ -65876,7 +65876,7 @@
       "is_pr": true,
       "created_at": "2026-11-26T06:33:14+00:00",
       "created_by": "xgbtxy",
-      "closed_at": null,
+      "closed_at": "2026-12-01T22:31:30+00:00",
       "closed_by": null
     },
     {
@@ -65922,11 +65922,13 @@
     {
       "number": 5755,
       "title": "Clarify recommended TOML configuration conventions",
-      "labels": [],
+      "labels": [
+        "ci: skip news"
+      ],
       "is_pr": true,
       "created_at": "2026-11-27T00:12:57+00:00",
       "created_by": "PriyansuMaurya",
-      "closed_at": null,
+      "closed_at": "2026-12-01T21:29:01+00:00",
       "closed_by": null
     },
     {
@@ -65936,7 +65938,7 @@
       "is_pr": true,
       "created_at": "2026-11-27T08:57:42+00:00",
       "created_by": "LowmistLMT",
-      "closed_at": null,
+      "closed_at": "2026-12-01T23:07:14+00:00",
       "closed_by": null
     },
     {
@@ -65958,8 +65960,8 @@
       "is_pr": false,
       "created_at": "2026-11-27T16:40:49+00:00",
       "created_by": "zedzhen",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-01T20:11:53+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 5759,
@@ -65968,7 +65970,7 @@
       "is_pr": true,
       "created_at": "2026-11-27T16:51:17+00:00",
       "created_by": "xixi-box",
-      "closed_at": null,
+      "closed_at": "2026-12-01T20:13:45+00:00",
       "closed_by": null
     },
     {
@@ -65978,7 +65980,7 @@
       "is_pr": true,
       "created_at": "2026-11-27T17:59:03+00:00",
       "created_by": "Finjineersdev",
-      "closed_at": null,
+      "closed_at": "2026-12-01T22:44:05+00:00",
       "closed_by": null
     },
     {
@@ -65988,17 +65990,19 @@
       "is_pr": true,
       "created_at": "2026-11-28T11:03:46+00:00",
       "created_by": "Harp404",
-      "closed_at": null,
+      "closed_at": "2026-12-01T23:09:43+00:00",
       "closed_by": null
     },
     {
       "number": 5762,
       "title": "Fix typo in editor integration docs",
-      "labels": [],
+      "labels": [
+        "ci: skip news"
+      ],
       "is_pr": true,
       "created_at": "2026-11-28T14:32:00+00:00",
       "created_by": "satchmakua",
-      "closed_at": null,
+      "closed_at": "2026-12-01T21:08:35+00:00",
       "closed_by": null
     },
     {
@@ -66018,7 +66022,7 @@
       "is_pr": true,
       "created_at": "2026-11-28T19:58:53+00:00",
       "created_by": "cansentay",
-      "closed_at": null,
+      "closed_at": "2026-12-01T23:01:28+00:00",
       "closed_by": null
     },
     {
@@ -66028,7 +66032,7 @@
       "is_pr": true,
       "created_at": "2026-11-29T02:50:15+00:00",
       "created_by": "ayoushbirjani4-spec",
-      "closed_at": null,
+      "closed_at": "2026-12-01T22:50:18+00:00",
       "closed_by": null
     },
     {
@@ -66038,8 +66042,8 @@
       "is_pr": false,
       "created_at": "2026-11-29T08:51:26+00:00",
       "created_by": "dongyikuan919",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-01T20:52:00+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 5770,
@@ -66048,7 +66052,7 @@
       "is_pr": true,
       "created_at": "2026-11-29T09:10:04+00:00",
       "created_by": "dongyikuan919",
-      "closed_at": null,
+      "closed_at": "2026-12-01T20:52:03+00:00",
       "closed_by": null
     },
     {
@@ -66088,7 +66092,7 @@
       "is_pr": true,
       "created_at": "2026-11-30T00:33:06+00:00",
       "created_by": "semanym",
-      "closed_at": null,
+      "closed_at": "2026-12-01T23:25:35+00:00",
       "closed_by": null
     },
     {
@@ -66108,8 +66112,8 @@
       "is_pr": false,
       "created_at": "2026-11-30T14:06:27+00:00",
       "created_by": "shashank11yadav",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-01T21:08:25+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 5777,
@@ -66118,7 +66122,27 @@
       "is_pr": true,
       "created_at": "2026-11-30T14:24:59+00:00",
       "created_by": "sulaimwn",
-      "closed_at": null,
+      "closed_at": "2026-12-01T21:08:23+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5778,
+      "title": "blackd-format: label stdin diffs like black, split Result.output, clarify -t",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-01T14:09:28+00:00",
+      "created_by": "IslamElsayed",
+      "closed_at": "2026-12-01T16:19:25+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5779,
+      "title": "Split async function arguments before type parameter bounds",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-01T17:31:17+00:00",
+      "created_by": "akoroderdeniteenfeld-sudo",
+      "closed_at": "2026-12-01T23:30:14+00:00",
       "closed_by": null
     }
   ],
@@ -66127,7 +66151,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-01T05:22:43+00:00",
+    "last_updated": "2026-12-02T12:48:28+00:00",
     "version": 1
   }
 }

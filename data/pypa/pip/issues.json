@@ -178883,6 +178883,30 @@
       "created_by": "rjrajput-web3",
       "closed_at": "2026-11-30T12:04:25+00:00",
       "closed_by": null
+    },
+    {
+      "number": 14478,
+      "title": "Show average download speed when progress bar finishes",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-01T16:48:51+00:00",
+      "created_by": "dualfroz",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14479,
+      "title": "Redact credentials in the page URL shown for a Link",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-01T22:02:14+00:00",
+      "created_by": "thepekkatree",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -178890,7 +178914,7 @@
       "owner": "pypa",
       "name": "pip"
     },
-    "last_updated": "2026-12-01T05:22:48+00:00",
+    "last_updated": "2026-12-02T12:48:45+00:00",
     "version": 1
   }
 }
