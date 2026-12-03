@@ -65709,7 +65709,7 @@
       "is_pr": true,
       "created_at": "2026-11-23T03:05:41+00:00",
       "created_by": "LuisFigueroaG",
-      "closed_at": null,
+      "closed_at": "2026-12-03T16:47:11+00:00",
       "closed_by": null
     },
     {
@@ -66144,6 +66144,48 @@
       "created_by": "akoroderdeniteenfeld-sudo",
       "closed_at": "2026-12-01T23:30:14+00:00",
       "closed_by": null
+    },
+    {
+      "number": 5784,
+      "title": "Black crashes with a raw traceback on malformed pyproject.toml instead of a clean error",
+      "labels": [],
+      "is_pr": false,
+      "created_at": "2026-12-03T02:00:42+00:00",
+      "created_by": "swastiktawate",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5785,
+      "title": "Fix crash when auto-discovering malformed pyproject.toml",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-03T02:13:15+00:00",
+      "created_by": "aloneangel45",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5786,
+      "title": "Clarify when Black uses the user-level configuration",
+      "labels": [
+        "ci: skip news"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-03T07:10:01+00:00",
+      "created_by": "valleysonata",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5787,
+      "title": "Preserve parenthesized string operands before comparisons",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-03T16:12:40+00:00",
+      "created_by": "JasonOA888",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -66151,7 +66193,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-02T12:48:28+00:00",
+    "last_updated": "2026-12-03T16:59:00+00:00",
     "version": 1
   }
 }
