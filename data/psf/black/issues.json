@@ -17229,8 +17229,8 @@
       "is_pr": false,
       "created_at": "2020-07-09T00:51:43+00:00",
       "created_by": "Conchylicultor",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-04T19:59:14+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 1541,
@@ -37687,8 +37687,8 @@
       "is_pr": false,
       "created_at": "2022-08-05T04:44:58+00:00",
       "created_by": "hauntsaninja",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-03T23:51:52+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 3211,
@@ -44300,8 +44300,8 @@
       "is_pr": false,
       "created_at": "2023-06-26T10:23:36+00:00",
       "created_by": "tmke8",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-04T19:23:12+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 3753,
@@ -65188,7 +65188,7 @@
       "is_pr": true,
       "created_at": "2026-11-10T03:50:09+00:00",
       "created_by": "deadstrobe5",
-      "closed_at": null,
+      "closed_at": "2026-12-03T22:40:14+00:00",
       "closed_by": null
     },
     {
@@ -65451,8 +65451,8 @@
       "is_pr": false,
       "created_at": "2026-11-18T06:34:54+00:00",
       "created_by": "Cyber-Marty",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-03T18:44:39+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 5709,
@@ -65461,7 +65461,7 @@
       "is_pr": true,
       "created_at": "2026-11-18T06:35:25+00:00",
       "created_by": "Cyber-Marty",
-      "closed_at": null,
+      "closed_at": "2026-12-03T18:44:45+00:00",
       "closed_by": null
     },
     {
@@ -65543,7 +65543,7 @@
       "is_pr": true,
       "created_at": "2026-11-20T05:46:57+00:00",
       "created_by": "Prateek99-s",
-      "closed_at": null,
+      "closed_at": "2026-12-03T18:44:42+00:00",
       "closed_by": null
     },
     {
@@ -65559,7 +65559,9 @@
     {
       "number": 5719,
       "title": "Wrap split positional strings next to string arguments",
-      "labels": [],
+      "labels": [
+        "S: needs discussion"
+      ],
       "is_pr": true,
       "created_at": "2026-11-20T21:31:25+00:00",
       "created_by": "wozhenbang2004",
@@ -65615,7 +65617,7 @@
       "is_pr": true,
       "created_at": "2026-11-21T09:42:40+00:00",
       "created_by": "b84330808",
-      "closed_at": null,
+      "closed_at": "2026-12-03T22:36:59+00:00",
       "closed_by": null
     },
     {
@@ -65625,7 +65627,7 @@
       "is_pr": true,
       "created_at": "2026-11-21T19:14:03+00:00",
       "created_by": "sohailshk",
-      "closed_at": null,
+      "closed_at": "2026-12-04T00:20:19+00:00",
       "closed_by": null
     },
     {
@@ -65635,7 +65637,7 @@
       "is_pr": true,
       "created_at": "2026-11-21T19:17:35+00:00",
       "created_by": "sohailshk",
-      "closed_at": null,
+      "closed_at": "2026-12-04T00:14:54+00:00",
       "closed_by": null
     },
     {
@@ -65655,7 +65657,7 @@
       "is_pr": true,
       "created_at": "2026-11-21T23:41:09+00:00",
       "created_by": "Ganesh1729-ui",
-      "closed_at": null,
+      "closed_at": "2026-12-03T18:44:38+00:00",
       "closed_by": null
     },
     {
@@ -65886,7 +65888,7 @@
       "is_pr": true,
       "created_at": "2026-11-26T06:33:22+00:00",
       "created_by": "xgbtxy",
-      "closed_at": null,
+      "closed_at": "2026-12-03T23:40:54+00:00",
       "closed_by": null
     },
     {
@@ -65948,7 +65950,7 @@
       "is_pr": true,
       "created_at": "2026-11-27T09:30:53+00:00",
       "created_by": "wiski-i",
-      "closed_at": null,
+      "closed_at": "2026-12-04T17:41:27+00:00",
       "closed_by": null
     },
     {
@@ -66152,8 +66154,8 @@
       "is_pr": false,
       "created_at": "2026-12-03T02:00:42+00:00",
       "created_by": "swastiktawate",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-03T17:23:41+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 5785,
@@ -66162,7 +66164,7 @@
       "is_pr": true,
       "created_at": "2026-12-03T02:13:15+00:00",
       "created_by": "aloneangel45",
-      "closed_at": null,
+      "closed_at": "2026-12-03T17:23:39+00:00",
       "closed_by": null
     },
     {
@@ -66174,7 +66176,7 @@
       "is_pr": true,
       "created_at": "2026-12-03T07:10:01+00:00",
       "created_by": "valleysonata",
-      "closed_at": null,
+      "closed_at": "2026-12-03T22:32:50+00:00",
       "closed_by": null
     },
     {
@@ -66184,6 +66186,44 @@
       "is_pr": true,
       "created_at": "2026-12-03T16:12:40+00:00",
       "created_by": "JasonOA888",
+      "closed_at": "2026-12-03T23:51:50+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5788,
+      "title": "Keep the parentheses of a tuple used as a with item",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-04T06:12:41+00:00",
+      "created_by": "farisbasha",
+      "closed_at": "2026-12-04T17:39:27+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5789,
+      "title": "Prepare release 26.12.0",
+      "labels": [
+        "ci: skip news",
+        "C: maintenance",
+        "ci: build all wheels"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-04T18:18:16+00:00",
+      "created_by": "JelleZijlstra",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5790,
+      "title": "Prepare release 27.1.0",
+      "labels": [
+        "ci: skip news",
+        "C: maintenance",
+        "ci: build all wheels"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-04T18:22:10+00:00",
+      "created_by": "JelleZijlstra",
       "closed_at": null,
       "closed_by": null
     }
@@ -66193,7 +66233,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-03T16:59:00+00:00",
+    "last_updated": "2026-12-04T22:16:23+00:00",
     "version": 1
   }
 }
