@@ -64204,7 +64204,7 @@
       "is_pr": true,
       "created_at": "2026-10-21T23:49:35+00:00",
       "created_by": "ump45nose",
-      "closed_at": null,
+      "closed_at": "2026-12-05T04:44:19+00:00",
       "closed_by": null
     },
     {
@@ -65754,7 +65754,7 @@
       "is_pr": true,
       "created_at": "2026-11-24T06:33:01+00:00",
       "created_by": "dependabot[bot]",
-      "closed_at": null,
+      "closed_at": "2026-12-05T04:54:05+00:00",
       "closed_by": null
     },
     {
@@ -66226,6 +66226,138 @@
       "created_by": "JelleZijlstra",
       "closed_at": null,
       "closed_by": null
+    },
+    {
+      "number": 5791,
+      "title": "Keep a comment after a `# fmt: skip` line on its own line",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-05T00:41:06+00:00",
+      "created_by": "farisbasha",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5792,
+      "title": "Keep a comment after a `# fmt: skip` line on its own line before a closing bracket",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-05T01:56:59+00:00",
+      "created_by": "LuisFigueroaG",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5793,
+      "title": "Avoid escaping quotes inside f-string and t-string replacement fields",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-05T03:39:54+00:00",
+      "created_by": "TranHoaiPhu",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5794,
+      "title": "fix: fix_trailing_whitespace",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-05T10:38:40+00:00",
+      "created_by": "Abyandzk",
+      "closed_at": "2026-12-05T10:43:39+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5795,
+      "title": "fix: fix_ruff",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-05T10:38:46+00:00",
+      "created_by": "Abyandzk",
+      "closed_at": "2026-12-05T10:43:43+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5796,
+      "title": "fix: fix_trailing_whitespace",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-05T10:45:05+00:00",
+      "created_by": "Abyandzk",
+      "closed_at": "2026-12-05T14:51:14+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5797,
+      "title": "fix: fix_ruff",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-05T10:45:11+00:00",
+      "created_by": "Abyandzk",
+      "closed_at": "2026-12-05T10:47:28+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5798,
+      "title": "fix: fix_copyright_year",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-05T10:52:54+00:00",
+      "created_by": "Abyandzk",
+      "closed_at": "2026-12-05T14:51:03+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5799,
+      "title": "fix: fix_markdown_lists",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-05T10:53:00+00:00",
+      "created_by": "Abyandzk",
+      "closed_at": "2026-12-05T14:50:54+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5800,
+      "title": "fix: fix_blank_lines",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-05T10:53:06+00:00",
+      "created_by": "Abyandzk",
+      "closed_at": "2026-12-05T14:50:36+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5801,
+      "title": "Wrap long keyword argument values in parentheses in preview style",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-05T15:46:48+00:00",
+      "created_by": "Alexander683",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5802,
+      "title": "stable style change in 26.10.0: long string return annotations don't get wrapped in parentheses anymore",
+      "labels": [
+        "T: bug"
+      ],
+      "is_pr": false,
+      "created_at": "2026-12-05T17:37:38+00:00",
+      "created_by": "Jetttyy777",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5803,
+      "title": "Restore stable parentheses for long string return annotations",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-05T17:47:07+00:00",
+      "created_by": "xixi-box",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -66233,7 +66365,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-04T22:16:23+00:00",
+    "last_updated": "2026-12-05T22:06:23+00:00",
     "version": 1
   }
 }

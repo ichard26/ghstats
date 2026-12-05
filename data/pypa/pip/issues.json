@@ -178949,12 +178949,35 @@
       "number": 14483,
       "title": "Pip 26.3 hits import blocker when no packages are installed",
       "labels": [
-        "type: bug",
-        "S: needs triage"
+        "type: bug"
       ],
       "is_pr": false,
       "created_at": "2026-12-04T19:51:58+00:00",
       "created_by": "djhoese",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14484,
+      "title": "Preload importlib.metadata._adapters before the install import guard",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-05T05:28:16+00:00",
+      "created_by": "SHURIKA6",
+      "closed_at": "2026-12-05T05:39:34+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 14485,
+      "title": "Limit installation summaries to installed packages",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-05T05:30:11+00:00",
+      "created_by": "notatallshaw",
       "closed_at": null,
       "closed_by": null
     }
@@ -178964,7 +178987,7 @@
       "owner": "pypa",
       "name": "pip"
     },
-    "last_updated": "2026-12-04T22:16:36+00:00",
+    "last_updated": "2026-12-05T22:06:35+00:00",
     "version": 1
   }
 }
