@@ -178980,6 +178980,64 @@
       "created_by": "notatallshaw",
       "closed_at": null,
       "closed_by": null
+    },
+    {
+      "number": 14486,
+      "title": "Hashes given on several lines for one project are checked inconsistently (result depends on line order and on hash algorithm)",
+      "labels": [],
+      "is_pr": false,
+      "created_at": "2026-12-06T02:29:19+00:00",
+      "created_by": "beartester34",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14487,
+      "title": "Avoid recursion errors in deep dependency graphs when logging and determining dependency order",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-06T03:05:16+00:00",
+      "created_by": "notatallshaw",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14488,
+      "title": "Fix RECORD parsing of Unicode line separators",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-06T07:40:20+00:00",
+      "created_by": "romilp619",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14489,
+      "title": "Fix wheel installs with the distutils scheme",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-06T16:23:58+00:00",
+      "created_by": "notatallshaw",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14490,
+      "title": "Release 26.3.1",
+      "labels": [
+        "type: maintenance"
+      ],
+      "is_pr": false,
+      "created_at": "2026-12-06T16:35:39+00:00",
+      "created_by": "notatallshaw",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -178987,7 +179045,7 @@
       "owner": "pypa",
       "name": "pip"
     },
-    "last_updated": "2026-12-05T22:06:35+00:00",
+    "last_updated": "2026-12-06T22:12:28+00:00",
     "version": 1
   }
 }

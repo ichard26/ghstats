@@ -61337,7 +61337,7 @@
       "is_pr": true,
       "created_at": "2026-07-28T16:12:45+00:00",
       "created_by": "harisawan-bit",
-      "closed_at": null,
+      "closed_at": "2026-12-05T22:39:35+00:00",
       "closed_by": null
     },
     {
@@ -64228,7 +64228,7 @@
       "is_pr": true,
       "created_at": "2026-10-22T07:04:17+00:00",
       "created_by": "beniamin-levin",
-      "closed_at": null,
+      "closed_at": "2026-12-05T23:45:11+00:00",
       "closed_by": null
     },
     {
@@ -64747,7 +64747,7 @@
       "is_pr": true,
       "created_at": "2026-10-29T19:52:34+00:00",
       "created_by": "voidstackloop",
-      "closed_at": null,
+      "closed_at": "2026-12-05T23:45:14+00:00",
       "closed_by": null
     },
     {
@@ -65914,11 +65914,13 @@
     {
       "number": 5754,
       "title": "perf: precompile parser DFA tables and reduce hot-path allocations",
-      "labels": [],
+      "labels": [
+        "ci: skip news"
+      ],
       "is_pr": true,
       "created_at": "2026-11-26T18:39:18+00:00",
       "created_by": "alexander-src",
-      "closed_at": null,
+      "closed_at": "2026-12-05T23:26:02+00:00",
       "closed_by": null
     },
     {
@@ -66210,7 +66212,7 @@
       "is_pr": true,
       "created_at": "2026-12-04T18:18:16+00:00",
       "created_by": "JelleZijlstra",
-      "closed_at": null,
+      "closed_at": "2026-12-06T03:33:32+00:00",
       "closed_by": null
     },
     {
@@ -66234,7 +66236,7 @@
       "is_pr": true,
       "created_at": "2026-12-05T00:41:06+00:00",
       "created_by": "farisbasha",
-      "closed_at": null,
+      "closed_at": "2026-12-05T23:38:16+00:00",
       "closed_by": null
     },
     {
@@ -66244,7 +66246,7 @@
       "is_pr": true,
       "created_at": "2026-12-05T01:56:59+00:00",
       "created_by": "LuisFigueroaG",
-      "closed_at": null,
+      "closed_at": "2026-12-05T23:38:15+00:00",
       "closed_by": null
     },
     {
@@ -66260,7 +66262,9 @@
     {
       "number": 5794,
       "title": "fix: fix_trailing_whitespace",
-      "labels": [],
+      "labels": [
+        "spam / ai"
+      ],
       "is_pr": true,
       "created_at": "2026-12-05T10:38:40+00:00",
       "created_by": "Abyandzk",
@@ -66270,7 +66274,9 @@
     {
       "number": 5795,
       "title": "fix: fix_ruff",
-      "labels": [],
+      "labels": [
+        "spam / ai"
+      ],
       "is_pr": true,
       "created_at": "2026-12-05T10:38:46+00:00",
       "created_by": "Abyandzk",
@@ -66280,7 +66286,9 @@
     {
       "number": 5796,
       "title": "fix: fix_trailing_whitespace",
-      "labels": [],
+      "labels": [
+        "spam / ai"
+      ],
       "is_pr": true,
       "created_at": "2026-12-05T10:45:05+00:00",
       "created_by": "Abyandzk",
@@ -66290,7 +66298,9 @@
     {
       "number": 5797,
       "title": "fix: fix_ruff",
-      "labels": [],
+      "labels": [
+        "spam / ai"
+      ],
       "is_pr": true,
       "created_at": "2026-12-05T10:45:11+00:00",
       "created_by": "Abyandzk",
@@ -66300,7 +66310,9 @@
     {
       "number": 5798,
       "title": "fix: fix_copyright_year",
-      "labels": [],
+      "labels": [
+        "spam / ai"
+      ],
       "is_pr": true,
       "created_at": "2026-12-05T10:52:54+00:00",
       "created_by": "Abyandzk",
@@ -66310,7 +66322,9 @@
     {
       "number": 5799,
       "title": "fix: fix_markdown_lists",
-      "labels": [],
+      "labels": [
+        "spam / ai"
+      ],
       "is_pr": true,
       "created_at": "2026-12-05T10:53:00+00:00",
       "created_by": "Abyandzk",
@@ -66320,7 +66334,9 @@
     {
       "number": 5800,
       "title": "fix: fix_blank_lines",
-      "labels": [],
+      "labels": [
+        "spam / ai"
+      ],
       "is_pr": true,
       "created_at": "2026-12-05T10:53:06+00:00",
       "created_by": "Abyandzk",
@@ -66346,8 +66362,8 @@
       "is_pr": false,
       "created_at": "2026-12-05T17:37:38+00:00",
       "created_by": "Jetttyy777",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-06T02:47:51+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 5803,
@@ -66356,6 +66372,109 @@
       "is_pr": true,
       "created_at": "2026-12-05T17:47:07+00:00",
       "created_by": "xixi-box",
+      "closed_at": "2026-12-05T23:00:53+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5804,
+      "title": "Hug only the outermost bracket pair in the hug-parens preview style",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-05T23:54:01+00:00",
+      "created_by": "xixi-box",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5805,
+      "title": "Don't normalize parens around splittable long string return types in stable",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-06T01:06:54+00:00",
+      "created_by": "cobaltt7",
+      "closed_at": "2026-12-06T02:47:51+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5806,
+      "title": "Add new changelog",
+      "labels": [
+        "ci: skip news",
+        "C: maintenance"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-06T03:33:59+00:00",
+      "created_by": "JelleZijlstra",
+      "closed_at": "2026-12-06T03:41:07+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5807,
+      "title": "Add tests for ipynb_diff, supports_feature guard, and cache stat OSError",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-06T03:36:29+00:00",
+      "created_by": "sohams5002",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5808,
+      "title": "Fix crash on a comment between two `# fmt: skip` lines in brackets",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-06T03:42:01+00:00",
+      "created_by": "Sonica-B",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5809,
+      "title": "Fix string_processing crash on long bare string expressions",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-06T09:00:07+00:00",
+      "created_by": "yuyongyan29-dev",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5810,
+      "title": "Explain how to preserve diagrams in docstrings",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-06T13:23:34+00:00",
+      "created_by": "ChinesePrince07",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5811,
+      "title": "AttributeError when pyproject.toml has a non-table `project` value next to [tool.black]",
+      "labels": [],
+      "is_pr": false,
+      "created_at": "2026-12-06T14:46:39+00:00",
+      "created_by": "shashank11yadav",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5812,
+      "title": "Report non-table project metadata as a configuration error",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-06T15:07:41+00:00",
+      "created_by": "narince",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5813,
+      "title": "Fix unparseable output for an annotated target like `((obj).attr): int = 5`",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-06T19:17:50+00:00",
+      "created_by": "farisbasha",
       "closed_at": null,
       "closed_by": null
     }
@@ -66365,7 +66484,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-05T22:06:23+00:00",
+    "last_updated": "2026-12-06T22:12:13+00:00",
     "version": 1
   }
 }
