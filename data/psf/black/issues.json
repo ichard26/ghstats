@@ -66411,11 +66411,13 @@
     {
       "number": 5807,
       "title": "Add tests for ipynb_diff, supports_feature guard, and cache stat OSError",
-      "labels": [],
+      "labels": [
+        "ci: skip news"
+      ],
       "is_pr": true,
       "created_at": "2026-12-06T03:36:29+00:00",
       "created_by": "sohams5002",
-      "closed_at": null,
+      "closed_at": "2026-12-07T01:44:20+00:00",
       "closed_by": null
     },
     {
@@ -66441,11 +66443,13 @@
     {
       "number": 5810,
       "title": "Explain how to preserve diagrams in docstrings",
-      "labels": [],
+      "labels": [
+        "ci: skip news"
+      ],
       "is_pr": true,
       "created_at": "2026-12-06T13:23:34+00:00",
       "created_by": "ChinesePrince07",
-      "closed_at": null,
+      "closed_at": "2026-12-07T01:54:30+00:00",
       "closed_by": null
     },
     {
@@ -66455,8 +66459,8 @@
       "is_pr": false,
       "created_at": "2026-12-06T14:46:39+00:00",
       "created_by": "shashank11yadav",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-07T01:46:13+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 5812,
@@ -66465,7 +66469,7 @@
       "is_pr": true,
       "created_at": "2026-12-06T15:07:41+00:00",
       "created_by": "narince",
-      "closed_at": null,
+      "closed_at": "2026-12-07T01:46:12+00:00",
       "closed_by": null
     },
     {
@@ -66477,6 +66481,111 @@
       "created_by": "farisbasha",
       "closed_at": null,
       "closed_by": null
+    },
+    {
+      "number": 5814,
+      "title": "Preserve CRLF in blackd-format diffs on Windows",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-06T23:45:34+00:00",
+      "created_by": "aslanmuradov",
+      "closed_at": "2026-12-07T01:54:13+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5815,
+      "title": "Fix target version inference for compatible-release requires-python",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-07T00:18:03+00:00",
+      "created_by": "FullStraing",
+      "closed_at": "2026-12-07T00:40:03+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5816,
+      "title": "Add tests for file discovery and source collection edge cases",
+      "labels": [
+        "ci: skip news"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-07T03:34:14+00:00",
+      "created_by": "sohams5002",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5817,
+      "title": "wrap_long_dict_values_in_parens: Don't wrap if it introduces another level of splitting",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-07T04:31:22+00:00",
+      "created_by": "cobaltt7",
+      "closed_at": "2026-12-07T05:16:42+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5818,
+      "title": "Remove preview features from the --enable-unstable-feature list without rejecting them",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-07T04:35:47+00:00",
+      "created_by": "cobaltt7",
+      "closed_at": "2026-12-07T05:16:45+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5819,
+      "title": "Bump wcwidth from 0.2.14 to 0.9.6",
+      "labels": [
+        "C: dependencies",
+        "ci: skip news"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-07T07:01:58+00:00",
+      "created_by": "dependabot[bot]",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5820,
+      "title": "Report non-string requires-python as a configuration error",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-07T12:46:43+00:00",
+      "created_by": "praffulomg",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5821,
+      "title": "Include minor version for exclusive '>' requires-python specifiers",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-07T20:53:09+00:00",
+      "created_by": "7mertyavuz",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5822,
+      "title": "Add `--ignore-fmt-comments` option",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-07T23:23:43+00:00",
+      "created_by": "cobaltt7",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5823,
+      "title": "Add tests for line-range parsing and sanitization edge cases",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-08T03:34:44+00:00",
+      "created_by": "sohams5002",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -66484,7 +66593,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-06T22:12:13+00:00",
+    "last_updated": "2026-12-08T03:56:35+00:00",
     "version": 1
   }
 }

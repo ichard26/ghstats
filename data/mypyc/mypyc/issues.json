@@ -13499,8 +13499,8 @@
       "is_pr": false,
       "created_at": "2026-05-20T01:06:58+00:00",
       "created_by": "SamWilsn",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-07T02:50:50+00:00",
+      "closed_by": "hauntsaninja"
     },
     {
       "number": 1196,
@@ -14221,7 +14221,7 @@
       "owner": "mypyc",
       "name": "mypyc"
     },
-    "last_updated": "2026-12-04T22:16:36+00:00",
+    "last_updated": "2026-12-08T03:56:48+00:00",
     "version": 1
   }
 }
