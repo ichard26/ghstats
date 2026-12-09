@@ -41941,8 +41941,8 @@
       "is_pr": false,
       "created_at": "2023-02-07T01:27:39+00:00",
       "created_by": "davidgilbertson",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-08T16:55:15+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 3554,
@@ -42819,8 +42819,8 @@
       "is_pr": false,
       "created_at": "2023-03-28T15:31:03+00:00",
       "created_by": "mvaled",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-08T16:55:41+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 3627,
@@ -66580,10 +66580,72 @@
     {
       "number": 5823,
       "title": "Add tests for line-range parsing and sanitization edge cases",
-      "labels": [],
+      "labels": [
+        "ci: skip news"
+      ],
       "is_pr": true,
       "created_at": "2026-12-08T03:34:44+00:00",
       "created_by": "sohams5002",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5824,
+      "title": "Add comment equivalence safety check (#3429)",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-08T05:15:43+00:00",
+      "created_by": "Prateek99-s",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5825,
+      "title": "Stabilize fix_magic_trailing_comma_trailer_split",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-08T10:52:25+00:00",
+      "created_by": "vinod-codes",
+      "closed_at": "2026-12-08T16:55:22+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5826,
+      "title": "Stabilize keep_commented_expressions_together",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-08T11:17:35+00:00",
+      "created_by": "vinod-codes",
+      "closed_at": "2026-12-08T16:56:29+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5827,
+      "title": "Fall back to user configuration when project pyproject.toml lacks [tool.black]",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-08T12:53:16+00:00",
+      "created_by": "vinod-codes",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5828,
+      "title": "--line-ranges produces invalid code for async statements with # fmt: skip on a header bracket",
+      "labels": [],
+      "is_pr": false,
+      "created_at": "2026-12-08T13:58:31+00:00",
+      "created_by": "Xiaoyi-f",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5829,
+      "title": "Fix --line-ranges splitting async statements with fmt: skip on a header bracket",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-08T14:00:19+00:00",
+      "created_by": "Xiaoyi-f",
       "closed_at": null,
       "closed_by": null
     }
@@ -66593,7 +66655,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-08T03:56:35+00:00",
+    "last_updated": "2026-12-09T01:06:01+00:00",
     "version": 1
   }
 }
