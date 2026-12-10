@@ -66648,6 +66648,108 @@
       "created_by": "Xiaoyi-f",
       "closed_at": null,
       "closed_by": null
+    },
+    {
+      "number": 5830,
+      "title": "Document the ValueError raised by infer_target_version",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-09T01:11:04+00:00",
+      "created_by": "SpiliosDimakopoulos",
+      "closed_at": "2026-12-09T18:32:55+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5831,
+      "title": "Keep unselected trailing blank lines when --line-ranges shortens the file",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-09T09:31:51+00:00",
+      "created_by": "Timotty",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5832,
+      "title": "Skip notebooks whose kernelspec declares a non-Python language",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-09T09:31:57+00:00",
+      "created_by": "Timotty",
+      "closed_at": "2026-12-09T18:34:44+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5833,
+      "title": "Apply --force-exclude to directories passed explicitly",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-09T09:32:02+00:00",
+      "created_by": "Timotty",
+      "closed_at": "2026-12-09T18:37:18+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5834,
+      "title": "fix(ranges): handle STANDALONE_COMMENT as async sibling for line-ranges",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-09T10:55:06+00:00",
+      "created_by": "rhdevid",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5835,
+      "title": "Wrap long assert messages in parentheses under preview style",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-09T12:03:36+00:00",
+      "created_by": "Prateek99-s",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5836,
+      "title": "`hug_parens_with_braces_and_square_brackets` isn't applied consistently",
+      "labels": [
+        "T: bug"
+      ],
+      "is_pr": false,
+      "created_at": "2026-12-09T19:12:44+00:00",
+      "created_by": "ruro",
+      "closed_at": "2026-12-09T20:20:20+00:00",
+      "closed_by": "cobaltt7"
+    },
+    {
+      "number": 5837,
+      "title": "Keep bracket hugging consistent with nested magic trailing commas",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-09T19:22:47+00:00",
+      "created_by": "xixi-box",
+      "closed_at": "2026-12-09T20:20:18+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5838,
+      "title": "Print a note when formatting a file takes a while",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-09T20:43:43+00:00",
+      "created_by": "levox00",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5839,
+      "title": "Wrap parts of binary operations in parentheses",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-09T23:59:04+00:00",
+      "created_by": "cobaltt7",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -66655,7 +66757,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-09T01:06:01+00:00",
+    "last_updated": "2026-12-10T05:25:49+00:00",
     "version": 1
   }
 }
