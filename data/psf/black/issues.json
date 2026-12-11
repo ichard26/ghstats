@@ -66750,6 +66750,102 @@
       "created_by": "cobaltt7",
       "closed_at": null,
       "closed_by": null
+    },
+    {
+      "number": 5840,
+      "title": "Fix crash on docstring lines ending in a form feed",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-10T05:44:12+00:00",
+      "created_by": "yuvrajtiwary-bitmesraece",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5841,
+      "title": "Test the lowest supported dependency versions in CI",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-10T08:37:26+00:00",
+      "created_by": "piyushrajput0",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5842,
+      "title": "Fix string_processing crash on a string after an operator at small line lengths",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-10T13:29:40+00:00",
+      "created_by": "cansentay",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5843,
+      "title": "Fix broken Actions status badge in README",
+      "labels": [
+        "ci: skip news"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-10T13:34:48+00:00",
+      "created_by": "SpiliosDimakopoulos",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5844,
+      "title": "Fix parsing of unpacking in augmented assignments",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-10T17:22:28+00:00",
+      "created_by": "shreyanshj10",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5845,
+      "title": "Split long plain attribute chains in preview mode",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-10T17:32:58+00:00",
+      "created_by": "ZixuanMu",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5846,
+      "title": "Fix target version inference for compatible-release requires-python constraints",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-11T02:04:29+00:00",
+      "created_by": "FrosterDL",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5847,
+      "title": "Write blackd-format diffs in the source encoding",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-11T05:15:43+00:00",
+      "created_by": "harithnabilf",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5848,
+      "title": "Bump stefanzweifel/git-auto-commit-action from 7.2.1 to 7.3.0",
+      "labels": [
+        "C: dependencies",
+        "ci: skip news",
+        "C: maintenance"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-11T06:31:40+00:00",
+      "created_by": "dependabot[bot]",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -66757,7 +66853,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-10T05:25:49+00:00",
+    "last_updated": "2026-12-11T07:24:55+00:00",
     "version": 1
   }
 }
