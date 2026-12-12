@@ -66846,6 +66846,76 @@
       "created_by": "dependabot[bot]",
       "closed_at": null,
       "closed_by": null
+    },
+    {
+      "number": 5849,
+      "title": "Fix crash on `await (1).real`",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-11T12:15:08+00:00",
+      "created_by": "Andres-devp",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5850,
+      "title": "Respect .gitignore files between the project root and a source directory",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-11T12:58:51+00:00",
+      "created_by": "thejesh23",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5852,
+      "title": "Keep the comma after a `# fmt: skip` bracket on the closing bracket's line",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-11T23:02:27+00:00",
+      "created_by": "sohan-bhat",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5853,
+      "title": "Fix crash on `# fmt: skip` after a parameter type that starts on the line above",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-11T23:05:56+00:00",
+      "created_by": "sohan-bhat",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5854,
+      "title": "Fix string_processing crash on raw and bytes strings with `\\N`",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-12T01:26:25+00:00",
+      "created_by": "mdemrc",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5855,
+      "title": "Fix crash on `# fmt: skip` on a clause header bracket after a skipped line",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-12T02:15:07+00:00",
+      "created_by": "Andres-devp",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5856,
+      "title": "wrap_comprehension_in: Keep parentheses for single-operator expressions",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-12T05:03:24+00:00",
+      "created_by": "Prateek99-s",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -66853,7 +66923,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-11T07:24:55+00:00",
+    "last_updated": "2026-12-12T07:20:48+00:00",
     "version": 1
   }
 }
