@@ -66738,7 +66738,7 @@
       "is_pr": true,
       "created_at": "2026-12-09T20:43:43+00:00",
       "created_by": "levox00",
-      "closed_at": null,
+      "closed_at": "2026-12-12T13:15:36+00:00",
       "closed_by": null
     },
     {
@@ -66916,6 +66916,86 @@
       "created_by": "Prateek99-s",
       "closed_at": null,
       "closed_by": null
+    },
+    {
+      "number": 5857,
+      "title": "Make --print-tree-diff test option possible to turn off",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-12T11:33:41+00:00",
+      "created_by": "SpiliosDimakopoulos",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5858,
+      "title": "Fix crash on `# fmt: skip` before an f-string in a skipped statement",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-12T14:15:05+00:00",
+      "created_by": "Andres-devp",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5859,
+      "title": "Speed up splitting long and deeply nested lines",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-12T14:39:01+00:00",
+      "created_by": "luffyxak",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5860,
+      "title": "Quote the right line in parse errors after a form feed",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-12T18:31:17+00:00",
+      "created_by": "ynaamane",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5861,
+      "title": "Fix --line-ranges producing invalid code when a fmt: off/on pair hides an else clause",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-12T18:42:40+00:00",
+      "created_by": "Daronely",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5862,
+      "title": "Keep trailing comments on their lines in attribute chains",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-12T21:33:21+00:00",
+      "created_by": "x-labb",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5863,
+      "title": "`# fmt: skip` on a `with` header bracket produces invalid code",
+      "labels": [],
+      "is_pr": false,
+      "created_at": "2026-12-13T03:34:27+00:00",
+      "created_by": "Xiaoyi-f",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5864,
+      "title": "Fix crash on a `# fmt: skip` bracket in a `with` header with an `as` suffix",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-13T03:36:06+00:00",
+      "created_by": "Xiaoyi-f",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -66923,7 +67003,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-12T07:20:48+00:00",
+    "last_updated": "2026-12-13T05:47:12+00:00",
     "version": 1
   }
 }
