@@ -66994,6 +66994,66 @@
       "is_pr": true,
       "created_at": "2026-12-13T03:36:06+00:00",
       "created_by": "Xiaoyi-f",
+      "closed_at": "2026-12-13T11:07:18+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5865,
+      "title": "Preserve with headers with fmt: skip on an opening bracket",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-13T07:54:24+00:00",
+      "created_by": "adithya-urban",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5866,
+      "title": "Clarify that --include filters files after exclusions",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-13T08:41:27+00:00",
+      "created_by": "ChinesePrince07",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5867,
+      "title": "Add a trailing comma when a single argument or element is split onto its own line",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-13T08:42:40+00:00",
+      "created_by": "vinod-codes",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5868,
+      "title": "Keep lines ending in Ruff pragmas unsplit, like `# type: ignore`",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-13T09:41:38+00:00",
+      "created_by": "amanyagami",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5869,
+      "title": "Reject non-positive and non-finite timeouts in blackd-format",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-13T10:11:35+00:00",
+      "created_by": "luxiaoyu070",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5870,
+      "title": "Keep comments around dict values in redundant parentheses (preview)",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-13T14:30:04+00:00",
+      "created_by": "APX403",
       "closed_at": null,
       "closed_by": null
     }
@@ -67003,7 +67063,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-13T05:47:12+00:00",
+    "last_updated": "2026-12-14T05:23:52+00:00",
     "version": 1
   }
 }
