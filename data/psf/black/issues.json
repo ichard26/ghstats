@@ -66844,7 +66844,7 @@
       "is_pr": true,
       "created_at": "2026-12-11T06:31:40+00:00",
       "created_by": "dependabot[bot]",
-      "closed_at": null,
+      "closed_at": "2026-12-14T07:01:15+00:00",
       "closed_by": null
     },
     {
@@ -67056,6 +67056,155 @@
       "created_by": "APX403",
       "closed_at": null,
       "closed_by": null
+    },
+    {
+      "number": 5871,
+      "title": "Bump stefanzweifel/git-auto-commit-action from 7.2.1 to 7.3.1",
+      "labels": [
+        "C: dependencies",
+        "ci: skip news",
+        "C: maintenance"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-14T07:01:10+00:00",
+      "created_by": "dependabot[bot]",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5872,
+      "title": "Bump cibuildwheel from 4.3.5 to 4.4.0",
+      "labels": [
+        "C: dependencies",
+        "ci: skip news"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-14T07:01:23+00:00",
+      "created_by": "dependabot[bot]",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5873,
+      "title": "GitHub Action fails to detect unsuitable runtime",
+      "labels": [
+        "T: bug"
+      ],
+      "is_pr": false,
+      "created_at": "2026-12-14T08:08:31+00:00",
+      "created_by": "stefan6419846",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5874,
+      "title": "Avoid importing tomllib when the GitHub Action starts",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-14T08:18:18+00:00",
+      "created_by": "xixi-box",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5875,
+      "title": "Keep string trailers outside the parentheses when string_processing splits a string",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-14T08:31:43+00:00",
+      "created_by": "vinod-codes",
+      "closed_at": "2026-12-14T08:43:07+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5876,
+      "title": "Add regression tests for `# fmt: skip` on comparison arguments (#3603)",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-14T08:41:49+00:00",
+      "created_by": "vinod-codes",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5877,
+      "title": "Keep string trailers outside the parentheses when string_processing splits a string",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-14T08:49:46+00:00",
+      "created_by": "vinod-codes",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5878,
+      "title": "Skip notebook cells ending in an invalid standalone or double semicolon",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-14T10:53:24+00:00",
+      "created_by": "yxshee",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5879,
+      "title": "RecursionError on deeply nested parse tree",
+      "labels": [],
+      "is_pr": false,
+      "created_at": "2026-12-14T23:20:58+00:00",
+      "created_by": "SeanKogan",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5880,
+      "title": "Format deeply nested expressions without RecursionError",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-14T23:33:15+00:00",
+      "created_by": "xixi-box",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5881,
+      "title": "Keep the indentation of brackets with a comment before an empty fmt: off/on block",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-15T02:08:54+00:00",
+      "created_by": "codemaster844",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5882,
+      "title": "Fix crash on `# fmt: skip` hiding the `in` of a comprehension or the `:` of a lambda",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-15T02:35:46+00:00",
+      "created_by": "LuisFigueroaG",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5883,
+      "title": "Report a clear error when the GitHub Action runs on Python older than 3.11",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-15T04:47:55+00:00",
+      "created_by": "Xiaoyi-f",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5884,
+      "title": "Fail cleanly instead of crashing with RecursionError on deeply nested input",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-15T10:18:29+00:00",
+      "created_by": "SeanKogan",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -67063,7 +67212,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-14T05:23:52+00:00",
+    "last_updated": "2026-12-15T11:47:01+00:00",
     "version": 1
   }
 }
