@@ -179075,7 +179075,7 @@
       "is_pr": true,
       "created_at": "2026-12-08T06:57:31+00:00",
       "created_by": "AmazingZ-sys",
-      "closed_at": null,
+      "closed_at": "2026-12-16T03:17:07+00:00",
       "closed_by": null
     },
     {
@@ -179217,7 +179217,7 @@
       "is_pr": true,
       "created_at": "2026-12-12T00:02:16+00:00",
       "created_by": "ESPIDRACER5",
-      "closed_at": null,
+      "closed_at": "2026-12-15T20:25:14+00:00",
       "closed_by": null
     },
     {
@@ -179386,6 +179386,44 @@
       "created_by": "ybdesire",
       "closed_at": "2026-12-15T03:28:19+00:00",
       "closed_by": "notatallshaw"
+    },
+    {
+      "number": 14521,
+      "title": "Defer main parser imports during shell completion",
+      "labels": [
+        "bot:chronographer:provided",
+        "resolution: AI policy"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-15T19:47:46+00:00",
+      "created_by": "hybridnoise",
+      "closed_at": "2026-12-16T03:31:42+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 14522,
+      "title": "Pip BOM includes version and purl for proper referencing",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-15T23:38:20+00:00",
+      "created_by": "prateekthe1st",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14523,
+      "title": "Generated SBOM does not include Pip version",
+      "labels": [
+        "type: feature request",
+        "S: needs triage"
+      ],
+      "is_pr": false,
+      "created_at": "2026-12-15T23:59:37+00:00",
+      "created_by": "prateekthe1st",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -179393,7 +179431,7 @@
       "owner": "pypa",
       "name": "pip"
     },
-    "last_updated": "2026-12-15T11:47:11+00:00",
+    "last_updated": "2026-12-16T07:15:05+00:00",
     "version": 1
   }
 }
