@@ -67215,6 +67215,36 @@
       "created_by": "codemaster844",
       "closed_at": null,
       "closed_by": null
+    },
+    {
+      "number": 5886,
+      "title": "Fix PermissionError crash on Windows network drives",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-17T07:31:06+00:00",
+      "created_by": "vinod-codes",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5887,
+      "title": "Merge implicitly concatenated strings in preview style",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-17T07:36:24+00:00",
+      "created_by": "vinod-codes",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5888,
+      "title": "Show cell diffs for Jupyter notebooks read from stdin",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-17T11:15:15+00:00",
+      "created_by": "Thanatos9404",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -67222,7 +67252,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-16T22:28:17+00:00",
+    "last_updated": "2026-12-17T19:29:24+00:00",
     "version": 1
   }
 }

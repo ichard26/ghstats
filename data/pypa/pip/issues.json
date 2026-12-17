@@ -179437,6 +179437,63 @@
       "created_by": "M0nd0R",
       "closed_at": "2026-12-16T15:31:33+00:00",
       "closed_by": null
+    },
+    {
+      "number": 14525,
+      "title": "sdist extraction falls back to tar_filter on Python 3.9.17, 3.10.12 and 3.11.4, so hard-link members escape the extraction directory",
+      "labels": [],
+      "is_pr": false,
+      "created_at": "2026-12-16T22:53:54+00:00",
+      "created_by": "pharaoh1bm7",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14526,
+      "title": "Uncaught TypeError when wheel has malformed console_scripts/gui_scripts entry point",
+      "labels": [
+        "type: feature request",
+        "C: error messages"
+      ],
+      "is_pr": false,
+      "created_at": "2026-12-17T09:59:11+00:00",
+      "created_by": "mcepl",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14527,
+      "title": "Reject escaping tar links in the data_filter fallback",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-17T11:09:55+00:00",
+      "created_by": "ManoharPaturi",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14528,
+      "title": "Raise InstallationError for malformed script entry points",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-17T15:41:58+00:00",
+      "created_by": "Zu67",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14529,
+      "title": "`pip lock` crashes with `ValueError: ... is not in the subpath of ...` for sibling/parent local directories or `-o subdir/pylock.toml`",
+      "labels": [],
+      "is_pr": false,
+      "created_at": "2026-12-17T19:09:31+00:00",
+      "created_by": "vuln-1",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -179444,7 +179501,7 @@
       "owner": "pypa",
       "name": "pip"
     },
-    "last_updated": "2026-12-16T22:28:20+00:00",
+    "last_updated": "2026-12-17T19:29:28+00:00",
     "version": 1
   }
 }
