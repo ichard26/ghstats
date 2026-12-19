@@ -67295,6 +67295,46 @@
       "created_by": "Cassius-stack",
       "closed_at": null,
       "closed_by": null
+    },
+    {
+      "number": 5894,
+      "title": "Format stdin alongside files in the same Black invocation",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-18T20:35:15+00:00",
+      "created_by": "Bembaby",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5895,
+      "title": "Report the original line number for parse errors with --skip-source-first-line",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-19T01:54:32+00:00",
+      "created_by": "savealamb",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5896,
+      "title": "Optimize Line.__str__ and Line.is_chained_assignment",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-19T08:54:58+00:00",
+      "created_by": "Cassius-stack",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5897,
+      "title": "Skip unreadable subdirectories instead of crashing",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-19T11:00:20+00:00",
+      "created_by": "vinilpolepalli",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -67302,7 +67342,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-18T19:26:51+00:00",
+    "last_updated": "2026-12-19T18:58:45+00:00",
     "version": 1
   }
 }
