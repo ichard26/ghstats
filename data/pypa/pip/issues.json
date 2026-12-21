@@ -179594,6 +179594,70 @@
       "created_by": "gofursp",
       "closed_at": null,
       "closed_by": null
+    },
+    {
+      "number": 14538,
+      "title": "Path prefix checks in is_local(), UninstallPathSet._permitted(), and BaseDistribution match sibling directories sharing a prefix",
+      "labels": [
+        "type: bug",
+        "S: needs triage",
+        "resolution: AI policy"
+      ],
+      "is_pr": false,
+      "created_at": "2026-12-20T00:21:21+00:00",
+      "created_by": "alexispaolo",
+      "closed_at": "2026-12-20T00:25:40+00:00",
+      "closed_by": "notatallshaw"
+    },
+    {
+      "number": 14539,
+      "title": "Enforce directory boundaries in normalized path prefix checks",
+      "labels": [
+        "bot:chronographer:provided",
+        "resolution: AI policy"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-20T00:27:26+00:00",
+      "created_by": "alexispaolo",
+      "closed_at": "2026-12-20T00:30:01+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 14540,
+      "title": "fix(lock): support relative parent paths for local directory entries",
+      "labels": [
+        "bot:chronographer:provided",
+        "resolution: AI policy"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-20T03:22:33+00:00",
+      "created_by": "Shashankcodelover",
+      "closed_at": "2026-12-20T03:24:37+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 14541,
+      "title": "Stop using `check_home` in `sysconfig.is_python_build` ",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-20T12:29:22+00:00",
+      "created_by": "konstin",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14542,
+      "title": "Scope index credential matching by scheme",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-20T17:02:17+00:00",
+      "created_by": "ipulbugbounty-coder",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -179601,7 +179665,7 @@
       "owner": "pypa",
       "name": "pip"
     },
-    "last_updated": "2026-12-19T18:58:49+00:00",
+    "last_updated": "2026-12-21T22:20:04+00:00",
     "version": 1
   }
 }
