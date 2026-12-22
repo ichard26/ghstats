@@ -23390,8 +23390,8 @@
       "is_pr": false,
       "created_at": "2021-03-16T11:25:50+00:00",
       "created_by": "raphaelquast",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-22T18:18:50+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 2049,
@@ -42030,8 +42030,8 @@
       "is_pr": false,
       "created_at": "2023-02-10T11:15:01+00:00",
       "created_by": "mwgamble",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-22T19:31:57+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 3561,
@@ -65511,7 +65511,7 @@
       "is_pr": true,
       "created_at": "2026-11-19T10:33:43+00:00",
       "created_by": "SnakeO",
-      "closed_at": null,
+      "closed_at": "2026-12-22T19:31:56+00:00",
       "closed_by": null
     },
     {
@@ -65908,7 +65908,7 @@
       "is_pr": true,
       "created_at": "2026-11-26T15:26:35+00:00",
       "created_by": "15r10nk",
-      "closed_at": null,
+      "closed_at": "2026-12-22T19:14:49+00:00",
       "closed_by": null
     },
     {
@@ -66016,7 +66016,7 @@
       "is_pr": true,
       "created_at": "2026-11-28T16:17:34+00:00",
       "created_by": "phatstraws",
-      "closed_at": null,
+      "closed_at": "2026-12-22T18:18:25+00:00",
       "closed_by": null
     },
     {
@@ -66574,7 +66574,7 @@
       "is_pr": true,
       "created_at": "2026-12-07T23:23:43+00:00",
       "created_by": "cobaltt7",
-      "closed_at": null,
+      "closed_at": "2026-12-22T19:17:29+00:00",
       "closed_by": null
     },
     {
@@ -66958,7 +66958,7 @@
       "is_pr": true,
       "created_at": "2026-12-12T14:39:01+00:00",
       "created_by": "luffyxak",
-      "closed_at": null,
+      "closed_at": "2026-12-22T18:30:14+00:00",
       "closed_by": null
     },
     {
@@ -67239,7 +67239,7 @@
       "is_pr": true,
       "created_at": "2026-12-17T07:31:06+00:00",
       "created_by": "vinod-codes",
-      "closed_at": null,
+      "closed_at": "2026-12-22T18:18:49+00:00",
       "closed_by": null
     },
     {
@@ -67333,7 +67333,7 @@
       "is_pr": true,
       "created_at": "2026-12-19T01:54:32+00:00",
       "created_by": "savealamb",
-      "closed_at": null,
+      "closed_at": "2026-12-22T18:28:58+00:00",
       "closed_by": null
     },
     {
@@ -67387,7 +67387,7 @@
       "is_pr": true,
       "created_at": "2026-12-20T05:36:06+00:00",
       "created_by": "AshayK003",
-      "closed_at": null,
+      "closed_at": "2026-12-22T00:49:21+00:00",
       "closed_by": null
     },
     {
@@ -67397,17 +67397,19 @@
       "is_pr": true,
       "created_at": "2026-12-20T05:37:40+00:00",
       "created_by": "AshayK003",
-      "closed_at": null,
+      "closed_at": "2026-12-22T00:09:04+00:00",
       "closed_by": null
     },
     {
       "number": 5902,
       "title": "Clarify blackd protocol docs",
-      "labels": [],
+      "labels": [
+        "ci: skip news"
+      ],
       "is_pr": true,
       "created_at": "2026-12-20T05:38:18+00:00",
       "created_by": "AshayK003",
-      "closed_at": null,
+      "closed_at": "2026-12-22T00:10:24+00:00",
       "closed_by": null
     },
     {
@@ -67417,17 +67419,19 @@
       "is_pr": true,
       "created_at": "2026-12-20T05:54:40+00:00",
       "created_by": "Rishi-Saraf",
-      "closed_at": null,
+      "closed_at": "2026-12-22T00:09:24+00:00",
       "closed_by": null
     },
     {
       "number": 5904,
       "title": "docs: make the quiet-mode error example reproducible",
-      "labels": [],
+      "labels": [
+        "ci: skip news"
+      ],
       "is_pr": true,
       "created_at": "2026-12-20T07:57:01+00:00",
       "created_by": "alphan3231",
-      "closed_at": null,
+      "closed_at": "2026-12-21T23:37:04+00:00",
       "closed_by": null
     },
     {
@@ -67467,7 +67471,7 @@
       "is_pr": true,
       "created_at": "2026-12-20T14:09:05+00:00",
       "created_by": "mubarizmuradov",
-      "closed_at": null,
+      "closed_at": "2026-12-21T23:14:00+00:00",
       "closed_by": null
     },
     {
@@ -67487,7 +67491,7 @@
       "is_pr": true,
       "created_at": "2026-12-20T19:41:26+00:00",
       "created_by": "Andres-devp",
-      "closed_at": null,
+      "closed_at": "2026-12-21T23:11:11+00:00",
       "closed_by": null
     },
     {
@@ -67497,7 +67501,7 @@
       "is_pr": true,
       "created_at": "2026-12-20T22:04:39+00:00",
       "created_by": "imharjot",
-      "closed_at": null,
+      "closed_at": "2026-12-21T23:10:52+00:00",
       "closed_by": null
     },
     {
@@ -67530,6 +67534,166 @@
       "is_pr": true,
       "created_at": "2026-12-21T08:52:25+00:00",
       "created_by": "imshah-id",
+      "closed_at": "2026-12-21T23:12:38+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5915,
+      "title": "Don't print SyntaxWarnings when formatting notebooks",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-21T23:26:49+00:00",
+      "created_by": "mekkyz",
+      "closed_at": "2026-12-22T00:55:19+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5916,
+      "title": "Fix comparison operands with a comment before the closing paren",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-21T23:36:52+00:00",
+      "created_by": "MaxUaLLM",
+      "closed_at": "2026-12-22T00:55:33+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5917,
+      "title": "Don't split docstrings or fmt: off blocks on non-newline separators",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-22T00:26:13+00:00",
+      "created_by": "shivaaa-git",
+      "closed_at": "2026-12-22T00:55:43+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5918,
+      "title": "Don't empty notebooks that contain a lone surrogate",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-22T03:07:44+00:00",
+      "created_by": "sevenv1",
+      "closed_at": "2026-12-22T17:35:02+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5919,
+      "title": "Fix crash on `# fmt: skip` hiding code up to the middle of a conditional expression",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-22T05:15:48+00:00",
+      "created_by": "nbhatt-atlassian",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5920,
+      "title": "Strip trailing carriage returns from formatted CRLF notebook cells",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-22T06:31:41+00:00",
+      "created_by": "shaurya703",
+      "closed_at": "2026-12-22T17:35:17+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5921,
+      "title": "Fix `# fmt: skip` on a clause header swallowing an earlier one-line clause",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-22T10:08:38+00:00",
+      "created_by": "madhurMongia",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5922,
+      "title": "Stabilize optional parentheses after merging raw string arguments",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-22T10:17:41+00:00",
+      "created_by": "stordkled",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5923,
+      "title": "Fix unstable formatting when merging short raw strings",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-22T10:21:53+00:00",
+      "created_by": "OhKazakh",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5924,
+      "title": "Fix raw string merge oscillation under --unstable",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-22T10:31:36+00:00",
+      "created_by": "M7MEDpro",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5925,
+      "title": "Remove the temporary cache file when replacing the cache fails",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-22T10:33:46+00:00",
+      "created_by": "harithnabilf",
+      "closed_at": "2026-12-22T17:34:18+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5926,
+      "title": "Keep parentheses around implicitly concatenated strings when hugging brackets",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-22T11:12:45+00:00",
+      "created_by": "yuvrajtiwary-bitmesraece",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5927,
+      "title": "Fix crash on a commented long string return annotation",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-22T12:02:50+00:00",
+      "created_by": "ynaamane",
+      "closed_at": "2026-12-22T17:40:07+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5929,
+      "title": "Show an error for a .gitignore file that is not UTF-8",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-22T12:34:55+00:00",
+      "created_by": "ynaamane",
+      "closed_at": "2026-12-22T17:37:02+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5930,
+      "title": "Skip cells with a non-Python cell magic below a Python one",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-22T17:38:52+00:00",
+      "created_by": "ynaamane",
+      "closed_at": "2026-12-22T17:55:30+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5931,
+      "title": "Keep parentheses around a % string at the head of a split method chain",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-22T18:08:42+00:00",
+      "created_by": "0xrichardlu",
       "closed_at": null,
       "closed_by": null
     }
@@ -67539,7 +67703,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-21T22:19:35+00:00",
+    "last_updated": "2026-12-22T20:39:01+00:00",
     "version": 1
   }
 }
