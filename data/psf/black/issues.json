@@ -67313,7 +67313,7 @@
       "is_pr": true,
       "created_at": "2026-12-18T17:42:17+00:00",
       "created_by": "Cassius-stack",
-      "closed_at": null,
+      "closed_at": "2026-12-23T01:18:43+00:00",
       "closed_by": null
     },
     {
@@ -67441,8 +67441,8 @@
       "is_pr": false,
       "created_at": "2026-12-20T11:20:41+00:00",
       "created_by": "whatsgood200",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-23T00:19:04+00:00",
+      "closed_by": "JelleZijlstra"
     },
     {
       "number": 5906,
@@ -67461,7 +67461,7 @@
       "is_pr": true,
       "created_at": "2026-12-20T13:30:04+00:00",
       "created_by": "Andres-devp",
-      "closed_at": null,
+      "closed_at": "2026-12-23T04:22:00+00:00",
       "closed_by": null
     },
     {
@@ -67614,7 +67614,7 @@
       "is_pr": true,
       "created_at": "2026-12-22T10:17:41+00:00",
       "created_by": "stordkled",
-      "closed_at": null,
+      "closed_at": "2026-12-23T00:19:03+00:00",
       "closed_by": null
     },
     {
@@ -67624,7 +67624,7 @@
       "is_pr": true,
       "created_at": "2026-12-22T10:21:53+00:00",
       "created_by": "OhKazakh",
-      "closed_at": null,
+      "closed_at": "2026-12-23T01:11:35+00:00",
       "closed_by": null
     },
     {
@@ -67634,7 +67634,7 @@
       "is_pr": true,
       "created_at": "2026-12-22T10:31:36+00:00",
       "created_by": "M7MEDpro",
-      "closed_at": null,
+      "closed_at": "2026-12-23T01:17:23+00:00",
       "closed_by": null
     },
     {
@@ -67696,6 +67696,116 @@
       "created_by": "0xrichardlu",
       "closed_at": null,
       "closed_by": null
+    },
+    {
+      "number": 5932,
+      "title": "blackd-format rewrites a Jupyter notebook and leaves invalid JSON",
+      "labels": [],
+      "is_pr": false,
+      "created_at": "2026-12-23T01:36:23+00:00",
+      "created_by": "M-Colley",
+      "closed_at": "2026-12-23T01:49:51+00:00",
+      "closed_by": "cobaltt7"
+    },
+    {
+      "number": 5933,
+      "title": "parse_pyproject_toml returns old options after pyproject.toml changes",
+      "labels": [],
+      "is_pr": false,
+      "created_at": "2026-12-23T01:36:25+00:00",
+      "created_by": "M-Colley",
+      "closed_at": "2026-12-23T01:50:45+00:00",
+      "closed_by": "cobaltt7"
+    },
+    {
+      "number": 5934,
+      "title": "Reject Jupyter notebooks in blackd-format",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-23T01:36:32+00:00",
+      "created_by": "M-Colley",
+      "closed_at": "2026-12-23T01:49:51+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5935,
+      "title": "Read pyproject.toml on each parse_pyproject_toml call",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-23T01:36:43+00:00",
+      "created_by": "M-Colley",
+      "closed_at": "2026-12-23T01:50:44+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5936,
+      "title": "Fall back to default cache dir when BLACK_CACHE_DIR is empty",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-23T03:51:00+00:00",
+      "created_by": "kaushalrog",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5937,
+      "title": "Report original line number for --code parse errors with --skip-source-first-line",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-23T03:51:03+00:00",
+      "created_by": "kaushalrog",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5938,
+      "title": "blackd: include X-Ignore-Fmt-Comments in CORS allow_headers",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-23T04:16:52+00:00",
+      "created_by": "kaushalrog",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5939,
+      "title": "Fix crash on a chained assignment with a list in redundant parentheses",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-23T11:30:06+00:00",
+      "created_by": "Andres-devp",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5940,
+      "title": "Fix comments after long strings being removed by string_processing",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-23T11:33:21+00:00",
+      "created_by": "ZeeEmn",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5941,
+      "title": "[psf/black] MAPTRIX audit: 40.7 / 100 (Needs work) \u2014 793 findings, top fixes inside",
+      "labels": [],
+      "is_pr": false,
+      "created_at": "2026-12-23T15:32:05+00:00",
+      "created_by": "ossama-elkholy",
+      "closed_at": "2026-12-23T15:44:12+00:00",
+      "closed_by": "cobaltt7"
+    },
+    {
+      "number": 5942,
+      "title": "Fix string_processing crash on a concatenated string before `# fmt: skip`",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-23T15:56:57+00:00",
+      "created_by": "mubarizmuradov",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -67703,7 +67813,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-22T20:39:01+00:00",
+    "last_updated": "2026-12-23T20:22:48+00:00",
     "version": 1
   }
 }

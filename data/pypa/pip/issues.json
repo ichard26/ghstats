@@ -178446,12 +178446,13 @@
       "number": 14441,
       "title": "Add stable anchors to changelog subsections",
       "labels": [
-        "bot:chronographer:provided"
+        "bot:chronographer:provided",
+        "resolution: AI policy"
       ],
       "is_pr": true,
       "created_at": "2026-11-17T08:18:02+00:00",
       "created_by": "hnwg",
-      "closed_at": null,
+      "closed_at": "2026-12-23T15:21:39+00:00",
       "closed_by": null
     },
     {
@@ -178890,12 +178891,13 @@
       "number": 14478,
       "title": "Show average download speed when progress bar finishes",
       "labels": [
-        "bot:chronographer:provided"
+        "bot:chronographer:provided",
+        "resolution: AI policy"
       ],
       "is_pr": true,
       "created_at": "2026-12-01T16:48:51+00:00",
       "created_by": "dualfroz",
-      "closed_at": null,
+      "closed_at": "2026-12-23T15:18:42+00:00",
       "closed_by": null
     },
     {
@@ -179045,12 +179047,13 @@
       "number": 14491,
       "title": "Install wheel data files under lib/ with --target",
       "labels": [
-        "bot:chronographer:provided"
+        "bot:chronographer:provided",
+        "resolution: AI policy"
       ],
       "is_pr": true,
       "created_at": "2026-12-07T16:58:48+00:00",
       "created_by": "vinilpolepalli",
-      "closed_at": null,
+      "closed_at": "2026-12-23T15:16:37+00:00",
       "closed_by": null
     },
     {
@@ -179151,12 +179154,13 @@
       "number": 14501,
       "title": "Redact URL credentials in pip freeze requirement diagnostics",
       "labels": [
-        "bot:chronographer:provided"
+        "bot:chronographer:provided",
+        "resolution: AI policy"
       ],
       "is_pr": true,
       "created_at": "2026-12-11T13:26:07+00:00",
       "created_by": "BernardoCarvajal",
-      "closed_at": null,
+      "closed_at": "2026-12-23T15:16:03+00:00",
       "closed_by": null
     },
     {
@@ -179236,12 +179240,13 @@
       "number": 14508,
       "title": "Honor hash-checking mode in build constraints with in-process build dependencies",
       "labels": [
-        "bot:chronographer:provided"
+        "bot:chronographer:provided",
+        "resolution: AI policy"
       ],
       "is_pr": true,
       "created_at": "2026-12-12T15:48:41+00:00",
       "created_by": "deepspace28",
-      "closed_at": null,
+      "closed_at": "2026-12-23T15:14:34+00:00",
       "closed_by": null
     },
     {
@@ -179470,7 +179475,7 @@
       "is_pr": true,
       "created_at": "2026-12-17T11:09:55+00:00",
       "created_by": "ManoharPaturi",
-      "closed_at": null,
+      "closed_at": "2026-12-23T15:13:26+00:00",
       "closed_by": null
     },
     {
@@ -179587,12 +179592,13 @@
       "number": 14537,
       "title": "Allow hash-checking mode for VCS requirements pinned to a full commit hash",
       "labels": [
-        "bot:chronographer:provided"
+        "bot:chronographer:provided",
+        "resolution: AI policy"
       ],
       "is_pr": true,
       "created_at": "2026-12-19T12:39:35+00:00",
       "created_by": "gofursp",
-      "closed_at": null,
+      "closed_at": "2026-12-23T15:08:28+00:00",
       "closed_by": null
     },
     {
@@ -179651,12 +179657,38 @@
       "number": 14542,
       "title": "Scope index credential matching by scheme",
       "labels": [
-        "bot:chronographer:provided"
+        "bot:chronographer:provided",
+        "resolution: AI policy"
       ],
       "is_pr": true,
       "created_at": "2026-12-20T17:02:17+00:00",
       "created_by": "ipulbugbounty-coder",
-      "closed_at": null,
+      "closed_at": "2026-12-23T15:07:11+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 14543,
+      "title": "Merge bytecode into an existing __pycache__ for --target",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-23T05:30:19+00:00",
+      "created_by": "SaltGardenia",
+      "closed_at": "2026-12-23T12:20:33+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 14544,
+      "title": "Fix pip lock crashing on local directories outside the lockfile directory",
+      "labels": [
+        "bot:chronographer:provided",
+        "resolution: AI policy"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-23T14:50:34+00:00",
+      "created_by": "Jake-Jiahao-Pan",
+      "closed_at": "2026-12-23T14:55:06+00:00",
       "closed_by": null
     }
   ],
@@ -179665,7 +179697,7 @@
       "owner": "pypa",
       "name": "pip"
     },
-    "last_updated": "2026-12-22T20:39:16+00:00",
+    "last_updated": "2026-12-23T20:23:03+00:00",
     "version": 1
   }
 }
