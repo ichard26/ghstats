@@ -14224,6 +14224,16 @@
       "created_by": "puchta",
       "closed_at": "2026-12-11T18:14:45+00:00",
       "closed_by": "p-sawicki"
+    },
+    {
+      "number": 1261,
+      "title": "bytes optimisations lost when using a union",
+      "labels": [],
+      "is_pr": false,
+      "created_at": "2026-12-23T20:59:29+00:00",
+      "created_by": "Dreamsorcerer",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -14231,7 +14241,7 @@
       "owner": "mypyc",
       "name": "mypyc"
     },
-    "last_updated": "2026-12-22T20:39:16+00:00",
+    "last_updated": "2026-12-24T20:26:03+00:00",
     "version": 1
   }
 }

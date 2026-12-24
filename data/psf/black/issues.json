@@ -67774,7 +67774,7 @@
       "is_pr": true,
       "created_at": "2026-12-23T11:30:06+00:00",
       "created_by": "Andres-devp",
-      "closed_at": null,
+      "closed_at": "2026-12-23T20:56:38+00:00",
       "closed_by": null
     },
     {
@@ -67806,6 +67806,156 @@
       "created_by": "mubarizmuradov",
       "closed_at": null,
       "closed_by": null
+    },
+    {
+      "number": 5943,
+      "title": "Fix crash when removing parentheses merges type: ignore comments",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-23T20:48:40+00:00",
+      "created_by": "tomaionescu",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5944,
+      "title": "Fix string_processing crash on long strings next to a dictionary",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-24T00:07:01+00:00",
+      "created_by": "ZeeEmn",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5945,
+      "title": "Retain spaces within split power operator chains",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-24T02:44:43+00:00",
+      "created_by": "cobaltt7",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5946,
+      "title": "Keep parentheses around tuples as-written",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-24T03:23:39+00:00",
+      "created_by": "cobaltt7",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5947,
+      "title": "pathspec 1.2.0rc1",
+      "labels": [],
+      "is_pr": false,
+      "created_at": "2026-12-24T03:55:25+00:00",
+      "created_by": "cpburnz",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5948,
+      "title": "Fix crash on `# fmt: skip` after a one-liner with a backslash in its header",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-24T04:03:06+00:00",
+      "created_by": "JakkulaVeerababu",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5949,
+      "title": "Report invalid blackd-format URLs instead of crashing",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-24T04:17:22+00:00",
+      "created_by": "DhyeyPatel007",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5950,
+      "title": "Recognize strings starting with `\\n` in `split_implicit_string_concatenations_at_newlines`",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-24T04:19:55+00:00",
+      "created_by": "cobaltt7",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5951,
+      "title": "Fix crash on `# type: ignore` comments after adjacent tokens",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-24T06:11:43+00:00",
+      "created_by": "zip1337",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5952,
+      "title": "Fix blackd parse error line numbers when skipping the first line",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-24T09:01:23+00:00",
+      "created_by": "Una-Mattina-bit",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5953,
+      "title": "Support parenthesized version specifiers in the GitHub Action",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-24T09:45:43+00:00",
+      "created_by": "OUTATlME",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5954,
+      "title": "Ignore `--skip-source-first-line` for Jupyter notebooks",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-24T15:42:53+00:00",
+      "created_by": "loocnguyn",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5955,
+      "title": "Cap pathspec<2 and handle bare '!' change in pathspec 1.2",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-24T15:57:52+00:00",
+      "created_by": "NirmalkumarNK2",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5956,
+      "title": "Don't add spaces inside f-strings in a `case` guard (preview)",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-24T16:15:01+00:00",
+      "created_by": "karthikodes",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5957,
+      "title": "Fix parsing of soft keywords nested in match and case lines",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-24T18:02:43+00:00",
+      "created_by": "DaniilPak",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -67813,7 +67963,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-23T20:22:48+00:00",
+    "last_updated": "2026-12-24T20:25:50+00:00",
     "version": 1
   }
 }

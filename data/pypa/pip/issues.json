@@ -179377,8 +179377,8 @@
       "is_pr": false,
       "created_at": "2026-12-14T14:02:03+00:00",
       "created_by": "priyanshi-100506",
-      "closed_at": "2026-12-14T16:29:59+00:00",
-      "closed_by": "priyanshi-100506"
+      "closed_at": null,
+      "closed_by": null
     },
     {
       "number": 14520,
@@ -179690,6 +179690,43 @@
       "created_by": "Jake-Jiahao-Pan",
       "closed_at": "2026-12-23T14:55:06+00:00",
       "closed_by": null
+    },
+    {
+      "number": 14545,
+      "title": "Report a diagnostic error for corrupted gzip responses",
+      "labels": [
+        "bot:chronographer:provided",
+        "resolution: AI policy"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-24T10:46:55+00:00",
+      "created_by": "alanchan-io",
+      "closed_at": "2026-12-24T11:34:49+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 14546,
+      "title": "Speed up comment stripping in requirements files",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-24T10:56:22+00:00",
+      "created_by": "Maxim-Mazurok",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14547,
+      "title": "Incorrect dependency resolution in the absence of version specifiers",
+      "labels": [
+        "type: support"
+      ],
+      "is_pr": false,
+      "created_at": "2026-12-24T17:40:11+00:00",
+      "created_by": "Famlam",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -179697,7 +179734,7 @@
       "owner": "pypa",
       "name": "pip"
     },
-    "last_updated": "2026-12-23T20:23:03+00:00",
+    "last_updated": "2026-12-24T20:26:04+00:00",
     "version": 1
   }
 }
