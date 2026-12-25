@@ -48319,8 +48319,8 @@
       "is_pr": false,
       "created_at": "2023-12-10T23:53:54+00:00",
       "created_by": "MichaReiser",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-25T17:43:33+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 4099,
@@ -67229,7 +67229,7 @@
       "is_pr": true,
       "created_at": "2026-12-16T00:42:07+00:00",
       "created_by": "codemaster844",
-      "closed_at": null,
+      "closed_at": "2026-12-25T18:57:38+00:00",
       "closed_by": null
     },
     {
@@ -67874,7 +67874,7 @@
       "is_pr": true,
       "created_at": "2026-12-24T04:17:22+00:00",
       "created_by": "DhyeyPatel007",
-      "closed_at": null,
+      "closed_at": "2026-12-25T00:09:40+00:00",
       "closed_by": null
     },
     {
@@ -67914,7 +67914,7 @@
       "is_pr": true,
       "created_at": "2026-12-24T09:45:43+00:00",
       "created_by": "OUTATlME",
-      "closed_at": null,
+      "closed_at": "2026-12-25T18:12:07+00:00",
       "closed_by": null
     },
     {
@@ -67924,13 +67924,15 @@
       "is_pr": true,
       "created_at": "2026-12-24T15:42:53+00:00",
       "created_by": "loocnguyn",
-      "closed_at": null,
+      "closed_at": "2026-12-25T00:27:58+00:00",
       "closed_by": null
     },
     {
       "number": 5955,
       "title": "Cap pathspec<2 and handle bare '!' change in pathspec 1.2",
-      "labels": [],
+      "labels": [
+        "ci: skip news"
+      ],
       "is_pr": true,
       "created_at": "2026-12-24T15:57:52+00:00",
       "created_by": "NirmalkumarNK2",
@@ -67944,7 +67946,7 @@
       "is_pr": true,
       "created_at": "2026-12-24T16:15:01+00:00",
       "created_by": "karthikodes",
-      "closed_at": null,
+      "closed_at": "2026-12-25T00:09:18+00:00",
       "closed_by": null
     },
     {
@@ -67954,6 +67956,168 @@
       "is_pr": true,
       "created_at": "2026-12-24T18:02:43+00:00",
       "created_by": "DaniilPak",
+      "closed_at": "2026-12-24T23:58:38+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5958,
+      "title": "Fix version normalization and raw-string splitting edge cases",
+      "labels": [],
+      "is_pr": false,
+      "created_at": "2026-12-24T20:46:01+00:00",
+      "created_by": "cmlcz",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5959,
+      "title": "Fix version and raw string edge cases",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-24T20:46:12+00:00",
+      "created_by": "cmlcz",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5960,
+      "title": "Avoid quadratic runtime in string_processing on long collections",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-24T21:57:51+00:00",
+      "created_by": "Ciastekbatak",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5961,
+      "title": "Don't unwrap names that could trigger automagics or autocalls in Jupyter notebooks",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-24T23:11:31+00:00",
+      "created_by": "cobaltt7",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5962,
+      "title": "Expand expressions with comments between",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-25T03:33:38+00:00",
+      "created_by": "cobaltt7",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5963,
+      "title": "Read the root .gitignore only when it can affect file discovery",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-25T07:03:28+00:00",
+      "created_by": "Zlongyang",
+      "closed_at": "2026-12-25T18:48:07+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5964,
+      "title": "Fix crash on `# fmt: skip` after a multiline `match` header",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-25T07:57:01+00:00",
+      "created_by": "loocnguyn",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5965,
+      "title": "Collapse repeated parentheses in preview style",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-25T09:00:35+00:00",
+      "created_by": "ninjahawk",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5966,
+      "title": "Fix crash on `# fmt: skip` with backslash continuations and semicolons",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-25T10:05:52+00:00",
+      "created_by": "zurrll",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5967,
+      "title": "Keep marks and the cursor in place when formatting in Vim",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-25T10:40:15+00:00",
+      "created_by": "skybleak333",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5968,
+      "title": "Preview style: long list inside comprehension unnecessarily converted to item-per-line format",
+      "labels": [
+        "T: bug"
+      ],
+      "is_pr": false,
+      "created_at": "2026-12-25T11:02:49+00:00",
+      "created_by": "SpecLad",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5969,
+      "title": "Avoid expanding short list RHS in preview comparator formatting",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-25T15:13:13+00:00",
+      "created_by": "ZYcerope",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5970,
+      "title": "fix(cache): clean up temporary file when Cache.write fails",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-25T16:28:01+00:00",
+      "created_by": "Yaraill",
+      "closed_at": "2026-12-25T19:20:45+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5971,
+      "title": "Fix crash on a starred tuple target in nested parentheses",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-25T16:32:58+00:00",
+      "created_by": "sadiqkhzn",
+      "closed_at": "2026-12-25T18:57:50+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5972,
+      "title": "Fix crash on nested parentheses in an awaited expression",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-25T16:33:07+00:00",
+      "created_by": "sadiqkhzn",
+      "closed_at": "2026-12-25T18:48:24+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5973,
+      "title": "Fix string_processing stripping call parens on literal and ellipsis callees",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-25T20:00:30+00:00",
+      "created_by": "shivanshjain456",
       "closed_at": null,
       "closed_by": null
     }
@@ -67963,7 +68127,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-24T20:25:50+00:00",
+    "last_updated": "2026-12-25T20:21:43+00:00",
     "version": 1
   }
 }
