@@ -43274,7 +43274,7 @@
       ],
       "is_pr": false,
       "created_at": "2023-04-28T01:02:37+00:00",
-      "created_by": "Loch64",
+      "created_by": "ghost",
       "closed_at": null,
       "closed_by": null
     },
@@ -62968,7 +62968,7 @@
       "is_pr": true,
       "created_at": "2026-09-28T22:07:14+00:00",
       "created_by": "pre-commit-ci[bot]",
-      "closed_at": null,
+      "closed_at": "2026-12-25T20:32:38+00:00",
       "closed_by": null
     },
     {
@@ -66743,12 +66743,12 @@
     },
     {
       "number": 5839,
-      "title": "Wrap parts of binary operations in parentheses",
+      "title": "Only hug comparators if splitting before it requires wrapping",
       "labels": [],
       "is_pr": true,
       "created_at": "2026-12-09T23:59:04+00:00",
       "created_by": "cobaltt7",
-      "closed_at": null,
+      "closed_at": "2026-12-25T23:28:45+00:00",
       "closed_by": null
     },
     {
@@ -66926,7 +66926,7 @@
       "is_pr": true,
       "created_at": "2026-12-12T05:03:24+00:00",
       "created_by": "Prateek99-s",
-      "closed_at": null,
+      "closed_at": "2026-12-25T20:46:07+00:00",
       "closed_by": null
     },
     {
@@ -67654,7 +67654,7 @@
       "is_pr": true,
       "created_at": "2026-12-22T11:12:45+00:00",
       "created_by": "yuvrajtiwary-bitmesraece",
-      "closed_at": null,
+      "closed_at": "2026-12-25T23:26:34+00:00",
       "closed_by": null
     },
     {
@@ -67744,7 +67744,7 @@
       "is_pr": true,
       "created_at": "2026-12-23T03:51:00+00:00",
       "created_by": "kaushalrog",
-      "closed_at": null,
+      "closed_at": "2026-12-25T23:28:55+00:00",
       "closed_by": null
     },
     {
@@ -67754,7 +67754,7 @@
       "is_pr": true,
       "created_at": "2026-12-23T03:51:03+00:00",
       "created_by": "kaushalrog",
-      "closed_at": null,
+      "closed_at": "2026-12-25T23:17:40+00:00",
       "closed_by": null
     },
     {
@@ -67764,7 +67764,7 @@
       "is_pr": true,
       "created_at": "2026-12-23T04:16:52+00:00",
       "created_by": "kaushalrog",
-      "closed_at": null,
+      "closed_at": "2026-12-25T23:17:20+00:00",
       "closed_by": null
     },
     {
@@ -67834,7 +67834,7 @@
       "is_pr": true,
       "created_at": "2026-12-24T02:44:43+00:00",
       "created_by": "cobaltt7",
-      "closed_at": null,
+      "closed_at": "2026-12-25T23:57:25+00:00",
       "closed_by": null
     },
     {
@@ -67844,7 +67844,7 @@
       "is_pr": true,
       "created_at": "2026-12-24T03:23:39+00:00",
       "created_by": "cobaltt7",
-      "closed_at": null,
+      "closed_at": "2026-12-25T23:33:12+00:00",
       "closed_by": null
     },
     {
@@ -67854,8 +67854,8 @@
       "is_pr": false,
       "created_at": "2026-12-24T03:55:25+00:00",
       "created_by": "cpburnz",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-25T20:46:29+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 5948,
@@ -67884,7 +67884,7 @@
       "is_pr": true,
       "created_at": "2026-12-24T04:19:55+00:00",
       "created_by": "cobaltt7",
-      "closed_at": null,
+      "closed_at": "2026-12-25T23:52:03+00:00",
       "closed_by": null
     },
     {
@@ -67936,7 +67936,7 @@
       "is_pr": true,
       "created_at": "2026-12-24T15:57:52+00:00",
       "created_by": "NirmalkumarNK2",
-      "closed_at": null,
+      "closed_at": "2026-12-25T20:46:28+00:00",
       "closed_by": null
     },
     {
@@ -67966,8 +67966,8 @@
       "is_pr": false,
       "created_at": "2026-12-24T20:46:01+00:00",
       "created_by": "cmlcz",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-25T20:42:31+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 5959,
@@ -67976,7 +67976,7 @@
       "is_pr": true,
       "created_at": "2026-12-24T20:46:12+00:00",
       "created_by": "cmlcz",
-      "closed_at": null,
+      "closed_at": "2026-12-25T20:42:30+00:00",
       "closed_by": null
     },
     {
@@ -67996,7 +67996,7 @@
       "is_pr": true,
       "created_at": "2026-12-24T23:11:31+00:00",
       "created_by": "cobaltt7",
-      "closed_at": null,
+      "closed_at": "2026-12-25T23:49:19+00:00",
       "closed_by": null
     },
     {
@@ -68006,7 +68006,7 @@
       "is_pr": true,
       "created_at": "2026-12-25T03:33:38+00:00",
       "created_by": "cobaltt7",
-      "closed_at": null,
+      "closed_at": "2026-12-25T23:47:53+00:00",
       "closed_by": null
     },
     {
@@ -68068,8 +68068,8 @@
       "is_pr": false,
       "created_at": "2026-12-25T11:02:49+00:00",
       "created_by": "SpecLad",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-26T00:59:16+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 5969,
@@ -68078,7 +68078,7 @@
       "is_pr": true,
       "created_at": "2026-12-25T15:13:13+00:00",
       "created_by": "ZYcerope",
-      "closed_at": null,
+      "closed_at": "2026-12-26T00:59:23+00:00",
       "closed_by": null
     },
     {
@@ -68120,6 +68120,300 @@
       "created_by": "shivanshjain456",
       "closed_at": null,
       "closed_by": null
+    },
+    {
+      "number": 5974,
+      "title": "Ignore empty NO_COLOR environment variable",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-25T20:28:47+00:00",
+      "created_by": "Rishi-Saraf",
+      "closed_at": "2026-12-25T23:34:05+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5975,
+      "title": "Add `--project-root` option to specify the project root",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-25T20:34:43+00:00",
+      "created_by": "llnzfr",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5976,
+      "title": "Keep trailers after a magic trailing comma when the line ends with a comment",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-25T22:51:39+00:00",
+      "created_by": "panvenaidu",
+      "closed_at": "2026-12-25T23:52:38+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5977,
+      "title": "Fix crash on comments inside a bracketed comprehension target",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-25T23:25:15+00:00",
+      "created_by": "neutroxium",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5978,
+      "title": "Don't hug dictionary operands if they already fit on one line",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-26T00:12:14+00:00",
+      "created_by": "yuvrajtiwary-bitmesraece",
+      "closed_at": "2026-12-26T00:50:51+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5979,
+      "title": "`required-version` specifiers accepted by the GitHub Action are rejected by Black",
+      "labels": [],
+      "is_pr": false,
+      "created_at": "2026-12-26T01:00:08+00:00",
+      "created_by": "OUTATlME",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5980,
+      "title": "Keep comments with their item when removing parentheses in subscripts",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-26T01:21:27+00:00",
+      "created_by": "yuvrajtiwary-bitmesraece",
+      "closed_at": "2026-12-26T02:37:01+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5981,
+      "title": "Fix unusable --diff output for files with a byte order mark",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-26T01:22:38+00:00",
+      "created_by": "loocnguyn",
+      "closed_at": "2026-12-26T02:31:19+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 5982,
+      "title": "Report notebooks without the expected structure in a readable error",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-26T01:22:44+00:00",
+      "created_by": "loocnguyn",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5983,
+      "title": "Handle bare carriage returns with --skip-source-first-line",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-26T01:33:21+00:00",
+      "created_by": "yxshee",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5984,
+      "title": "Accept PEP 440 version specifiers in --required-version",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-26T01:48:45+00:00",
+      "created_by": "cangercat",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5985,
+      "title": "Fix crash on a comment in a trailer after a magic trailing comma",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-26T02:18:39+00:00",
+      "created_by": "a1106629554-collab",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5986,
+      "title": "Keep comments in order when moving them before an operator",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-26T02:51:13+00:00",
+      "created_by": "yuvrajtiwary-bitmesraece",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5987,
+      "title": "Preview: crash when several comparison operands have parentheses split over lines",
+      "labels": [
+        "T: bug"
+      ],
+      "is_pr": false,
+      "created_at": "2026-12-26T03:04:04+00:00",
+      "created_by": "ashokram-si",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5988,
+      "title": "Point the caret in parse errors at the unexpected token",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-26T03:04:12+00:00",
+      "created_by": "harshdubey6",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5989,
+      "title": "Fix crash on several comparison operands in multiline parentheses",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-26T03:17:02+00:00",
+      "created_by": "ashokram-si",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5990,
+      "title": "Process repeated file paths only once in blackd-format",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-26T04:06:55+00:00",
+      "created_by": "lu666by",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5991,
+      "title": "Respect g:black_target_version in the Vim plugin",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-26T04:28:19+00:00",
+      "created_by": "shihabulminhaz",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5992,
+      "title": "Avoid running out of masks for four-character IPython magics",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-26T04:32:17+00:00",
+      "created_by": "yxshee",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5993,
+      "title": "Fix string_processing crashes on a comment line next to a string",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-26T08:12:26+00:00",
+      "created_by": "garvit-pandia",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5994,
+      "title": "Fix crash on a multiline dictionary value ending with `# fmt: skip`",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-26T08:18:08+00:00",
+      "created_by": "garvit-pandia",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5995,
+      "title": "Preserve file names in diff headers when the source uses a different encoding",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-26T08:33:48+00:00",
+      "created_by": "yxshee",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5996,
+      "title": "Fix `--skip-magic-trailing-comma` crash on a comment before an only item in parentheses",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-26T08:34:33+00:00",
+      "created_by": "garvit-pandia",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5997,
+      "title": "black --check exits 0 and prints All done when a multi file run is interrupted (updated case)",
+      "labels": [
+        "T: enhancement"
+      ],
+      "is_pr": false,
+      "created_at": "2026-12-26T09:06:55+00:00",
+      "created_by": "protobuf-harvest",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5998,
+      "title": "Fix cache hits across symlinks with different file types",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-26T09:50:49+00:00",
+      "created_by": "Bembaby",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 5999,
+      "title": "Preserve the UTF-8 byte order mark when formatting with blackd",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-26T10:30:31+00:00",
+      "created_by": "Bembaby",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6000,
+      "title": "Fix crash on `# fmt: off` around parenthesized `with` content",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-26T13:37:51+00:00",
+      "created_by": "M-Colley",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6001,
+      "title": "fix(concurrency): do not exit 0 when --check is interrupted after tasks complete (#5997)",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-26T14:08:08+00:00",
+      "created_by": "mohitrajdeo",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6002,
+      "title": "Preserve an LF shebang when skipping the first line of a CRLF file",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-26T16:28:14+00:00",
+      "created_by": "kaushalrog",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -68127,7 +68421,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-25T20:21:43+00:00",
+    "last_updated": "2026-12-26T19:14:47+00:00",
     "version": 1
   }
 }
