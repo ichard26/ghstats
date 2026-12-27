@@ -68414,6 +68414,56 @@
       "created_by": "kaushalrog",
       "closed_at": null,
       "closed_by": null
+    },
+    {
+      "number": 6003,
+      "title": "Add Linux riscv64 mypyc wheel builds",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-27T00:09:53+00:00",
+      "created_by": "luhenry",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6004,
+      "title": "Speed up BracketTracker.mark and delimiter classification",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-27T00:25:10+00:00",
+      "created_by": "0xtoward",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6005,
+      "title": "Keep parentheses on long bare string comparison operands",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-27T01:18:02+00:00",
+      "created_by": "M-Colley",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6006,
+      "title": "Show the Jupyter install hint when --ipynb hits a missing dependency",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-27T06:36:53+00:00",
+      "created_by": "yolo-wuyou",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6007,
+      "title": "Fix crash on a parenthesized starred `for` target with a comment",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-27T10:41:47+00:00",
+      "created_by": "vigneshm-builds",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -68421,7 +68471,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-26T19:14:47+00:00",
+    "last_updated": "2026-12-27T19:22:18+00:00",
     "version": 1
   }
 }

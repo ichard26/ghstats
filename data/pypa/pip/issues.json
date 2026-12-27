@@ -149067,7 +149067,8 @@
       "title": "PEP658 metadata URL calculation bug",
       "labels": [
         "type: bug",
-        "state: needs discussion"
+        "state: needs discussion",
+        "PEP implementation"
       ],
       "is_pr": false,
       "created_at": "2023-05-17T08:16:09+00:00",
@@ -172641,8 +172642,8 @@
       "is_pr": false,
       "created_at": "2026-04-29T17:31:09+00:00",
       "created_by": "sbidoul",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-27T09:19:55+00:00",
+      "closed_by": "sbidoul"
     },
     {
       "number": 13963,
@@ -177436,12 +177437,14 @@
     {
       "number": 14357,
       "title": "PEP 658 metadata URL appends `.metadata` to the query string instead of the path",
-      "labels": [],
+      "labels": [
+        "resolution: duplicate"
+      ],
       "is_pr": false,
       "created_at": "2026-10-14T07:08:30+00:00",
       "created_by": "KRRT7",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-27T16:49:20+00:00",
+      "closed_by": "ichard26"
     },
     {
       "number": 14358,
@@ -177522,8 +177525,8 @@
       "is_pr": false,
       "created_at": "2026-10-15T14:59:32+00:00",
       "created_by": "webknjaz",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-27T16:19:24+00:00",
+      "closed_by": "ichard26"
     },
     {
       "number": 14365,
@@ -178503,7 +178506,7 @@
       "is_pr": true,
       "created_at": "2026-11-18T16:46:43+00:00",
       "created_by": "Tirth00000",
-      "closed_at": null,
+      "closed_at": "2026-12-27T16:42:13+00:00",
       "closed_by": null
     },
     {
@@ -179804,7 +179807,9 @@
     {
       "number": 14554,
       "title": "#subdirectory= fragment can point outside the downloaded archive",
-      "labels": [],
+      "labels": [
+        "type: bug"
+      ],
       "is_pr": false,
       "created_at": "2026-12-26T16:24:22+00:00",
       "created_by": "VCoder101",
@@ -179836,6 +179841,30 @@
       "created_by": "Anonymusss12e",
       "closed_at": null,
       "closed_by": null
+    },
+    {
+      "number": 14557,
+      "title": "Resolve symlinks in all is_within_directory containment checks",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-27T01:55:06+00:00",
+      "created_by": "Flix3574",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14558,
+      "title": "Let ``pip lock`` support local directories outside of lock directory root",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-27T10:29:48+00:00",
+      "created_by": "sbidoul",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -179843,7 +179872,7 @@
       "owner": "pypa",
       "name": "pip"
     },
-    "last_updated": "2026-12-26T19:15:09+00:00",
+    "last_updated": "2026-12-27T19:22:25+00:00",
     "version": 1
   }
 }
