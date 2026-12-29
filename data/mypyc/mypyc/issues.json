@@ -14234,6 +14234,18 @@
       "created_by": "Dreamsorcerer",
       "closed_at": null,
       "closed_by": null
+    },
+    {
+      "number": 1262,
+      "title": "aiohttp tracking issue",
+      "labels": [
+        "meta"
+      ],
+      "is_pr": false,
+      "created_at": "2026-12-29T00:58:43+00:00",
+      "created_by": "hauntsaninja",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -14241,7 +14253,7 @@
       "owner": "mypyc",
       "name": "mypyc"
     },
-    "last_updated": "2026-12-29T00:01:03+00:00",
+    "last_updated": "2026-12-29T21:41:26+00:00",
     "version": 1
   }
 }

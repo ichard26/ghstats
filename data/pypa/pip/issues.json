@@ -178010,12 +178010,13 @@
       "number": 14405,
       "title": "Fix PEP 658 metadata URL for distribution URLs with a query string",
       "labels": [
-        "bot:chronographer:provided"
+        "bot:chronographer:provided",
+        "resolution: AI policy"
       ],
       "is_pr": true,
       "created_at": "2026-10-26T19:08:03+00:00",
       "created_by": "PRINCE2-AI",
-      "closed_at": null,
+      "closed_at": "2026-12-29T16:44:50+00:00",
       "closed_by": null
     },
     {
@@ -178056,12 +178057,13 @@
       "number": 14409,
       "title": "Improve the requires-python mismatch error message",
       "labels": [
-        "bot:chronographer:provided"
+        "bot:chronographer:provided",
+        "resolution: AI policy"
       ],
       "is_pr": true,
       "created_at": "2026-10-27T05:38:50+00:00",
       "created_by": "PRINCE2-AI",
-      "closed_at": null,
+      "closed_at": "2026-12-29T16:44:36+00:00",
       "closed_by": null
     },
     {
@@ -178302,12 +178304,13 @@
       "number": 14429,
       "title": "Redact credentials in pip config list and debug output",
       "labels": [
-        "bot:chronographer:provided"
+        "bot:chronographer:provided",
+        "resolution: AI policy"
       ],
       "is_pr": true,
       "created_at": "2026-11-07T20:55:26+00:00",
       "created_by": "DipanshuAmbilkar03",
-      "closed_at": null,
+      "closed_at": "2026-12-29T16:43:32+00:00",
       "closed_by": null
     },
     {
@@ -178548,24 +178551,26 @@
       "number": 14449,
       "title": "Document how direct URL constraints interact with requirements",
       "labels": [
-        "bot:chronographer:provided"
+        "bot:chronographer:provided",
+        "resolution: AI policy"
       ],
       "is_pr": true,
       "created_at": "2026-11-22T06:32:56+00:00",
       "created_by": "kunalkshah1",
-      "closed_at": null,
+      "closed_at": "2026-12-29T16:41:47+00:00",
       "closed_by": null
     },
     {
       "number": 14450,
       "title": "Include build settings in the wheel cache key",
       "labels": [
-        "bot:chronographer:provided"
+        "bot:chronographer:provided",
+        "resolution: AI policy"
       ],
       "is_pr": true,
       "created_at": "2026-11-22T06:51:49+00:00",
       "created_by": "kunalkshah1",
-      "closed_at": null,
+      "closed_at": "2026-12-29T16:40:31+00:00",
       "closed_by": null
     },
     {
@@ -178608,12 +178613,13 @@
       "number": 14454,
       "title": "Fix --trusted-host adapter selection when redirect URL contains userinfo",
       "labels": [
-        "bot:chronographer:provided"
+        "bot:chronographer:provided",
+        "resolution: AI policy"
       ],
       "is_pr": true,
       "created_at": "2026-11-24T11:08:10+00:00",
       "created_by": "shahmanager",
-      "closed_at": null,
+      "closed_at": "2026-12-29T16:39:22+00:00",
       "closed_by": null
     },
     {
@@ -179748,12 +179754,13 @@
       "number": 14549,
       "title": "Don't remove files installed earlier in the same run when upgrading",
       "labels": [
-        "bot:chronographer:provided"
+        "bot:chronographer:provided",
+        "resolution: AI policy"
       ],
       "is_pr": true,
       "created_at": "2026-12-25T07:42:27+00:00",
       "created_by": "mutasim-rehman",
-      "closed_at": null,
+      "closed_at": "2026-12-29T16:14:16+00:00",
       "closed_by": null
     },
     {
@@ -179936,6 +179943,50 @@
       "is_pr": true,
       "created_at": "2026-12-28T21:59:19+00:00",
       "created_by": "sainath998",
+      "closed_at": "2026-12-29T15:58:20+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 14565,
+      "title": "ci: add pip cache, shallow clone, and timeout-minutes",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-29T02:18:35+00:00",
+      "created_by": "shiftline-tw",
+      "closed_at": "2026-12-29T02:36:21+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 14566,
+      "title": "Zip extraction does not resolve symlinks in the destination, unlike tar extraction",
+      "labels": [],
+      "is_pr": false,
+      "created_at": "2026-12-29T17:01:59+00:00",
+      "created_by": "SushantBhardwaj16",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14567,
+      "title": "Reject zip members redirected outside destination by symlink",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-29T18:25:14+00:00",
+      "created_by": "SushantBhardwaj16",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14568,
+      "title": "Check that wheel bytecode records the installed source path",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-29T18:55:05+00:00",
+      "created_by": "HaseebUllahButt",
       "closed_at": null,
       "closed_by": null
     }
@@ -179945,7 +179996,7 @@
       "owner": "pypa",
       "name": "pip"
     },
-    "last_updated": "2026-12-29T00:01:04+00:00",
+    "last_updated": "2026-12-29T21:41:27+00:00",
     "version": 1
   }
 }

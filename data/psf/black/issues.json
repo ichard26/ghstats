@@ -43275,8 +43275,8 @@
       "is_pr": false,
       "created_at": "2023-04-28T01:02:37+00:00",
       "created_by": "ghost",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-29T17:08:47+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 3667,
@@ -63136,8 +63136,8 @@
       "is_pr": false,
       "created_at": "2026-10-02T11:11:24+00:00",
       "created_by": "maple-pwn",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-29T17:34:58+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 5469,
@@ -66856,7 +66856,7 @@
       "is_pr": true,
       "created_at": "2026-12-11T12:15:08+00:00",
       "created_by": "Andres-devp",
-      "closed_at": null,
+      "closed_at": "2026-12-29T17:17:20+00:00",
       "closed_by": null
     },
     {
@@ -67814,7 +67814,7 @@
       "is_pr": true,
       "created_at": "2026-12-23T20:48:40+00:00",
       "created_by": "tomaionescu",
-      "closed_at": null,
+      "closed_at": "2026-12-29T20:12:13+00:00",
       "closed_by": null
     },
     {
@@ -68208,7 +68208,7 @@
       "is_pr": true,
       "created_at": "2026-12-26T01:22:44+00:00",
       "created_by": "loocnguyn",
-      "closed_at": null,
+      "closed_at": "2026-12-29T17:46:48+00:00",
       "closed_by": null
     },
     {
@@ -68218,7 +68218,7 @@
       "is_pr": true,
       "created_at": "2026-12-26T01:33:21+00:00",
       "created_by": "yxshee",
-      "closed_at": null,
+      "closed_at": "2026-12-29T17:39:26+00:00",
       "closed_by": null
     },
     {
@@ -68270,7 +68270,7 @@
       "is_pr": true,
       "created_at": "2026-12-26T03:04:12+00:00",
       "created_by": "harshdubey6",
-      "closed_at": null,
+      "closed_at": "2026-12-29T18:09:28+00:00",
       "closed_by": null
     },
     {
@@ -68290,7 +68290,7 @@
       "is_pr": true,
       "created_at": "2026-12-26T04:06:55+00:00",
       "created_by": "lu666by",
-      "closed_at": null,
+      "closed_at": "2026-12-29T18:09:44+00:00",
       "closed_by": null
     },
     {
@@ -68300,7 +68300,7 @@
       "is_pr": true,
       "created_at": "2026-12-26T04:28:19+00:00",
       "created_by": "shihabulminhaz",
-      "closed_at": null,
+      "closed_at": "2026-12-29T17:56:35+00:00",
       "closed_by": null
     },
     {
@@ -68310,7 +68310,7 @@
       "is_pr": true,
       "created_at": "2026-12-26T04:32:17+00:00",
       "created_by": "yxshee",
-      "closed_at": null,
+      "closed_at": "2026-12-29T17:59:14+00:00",
       "closed_by": null
     },
     {
@@ -68340,7 +68340,7 @@
       "is_pr": true,
       "created_at": "2026-12-26T08:33:48+00:00",
       "created_by": "yxshee",
-      "closed_at": null,
+      "closed_at": "2026-12-29T17:49:18+00:00",
       "closed_by": null
     },
     {
@@ -68372,7 +68372,7 @@
       "is_pr": true,
       "created_at": "2026-12-26T09:50:49+00:00",
       "created_by": "Bembaby",
-      "closed_at": null,
+      "closed_at": "2026-12-29T18:09:54+00:00",
       "closed_by": null
     },
     {
@@ -68382,7 +68382,7 @@
       "is_pr": true,
       "created_at": "2026-12-26T10:30:31+00:00",
       "created_by": "Bembaby",
-      "closed_at": null,
+      "closed_at": "2026-12-29T17:54:48+00:00",
       "closed_by": null
     },
     {
@@ -68412,13 +68412,15 @@
       "is_pr": true,
       "created_at": "2026-12-26T16:28:14+00:00",
       "created_by": "kaushalrog",
-      "closed_at": null,
+      "closed_at": "2026-12-29T18:10:46+00:00",
       "closed_by": null
     },
     {
       "number": 6003,
       "title": "Add Linux riscv64 mypyc wheel builds",
-      "labels": [],
+      "labels": [
+        "ci: build all wheels"
+      ],
       "is_pr": true,
       "created_at": "2026-12-27T00:09:53+00:00",
       "created_by": "luhenry",
@@ -68428,7 +68430,9 @@
     {
       "number": 6004,
       "title": "Speed up BracketTracker.mark and delimiter classification",
-      "labels": [],
+      "labels": [
+        "ci: skip news"
+      ],
       "is_pr": true,
       "created_at": "2026-12-27T00:25:10+00:00",
       "created_by": "0xtoward",
@@ -68452,7 +68456,7 @@
       "is_pr": true,
       "created_at": "2026-12-27T06:36:53+00:00",
       "created_by": "yolo-wuyou",
-      "closed_at": null,
+      "closed_at": "2026-12-29T18:34:08+00:00",
       "closed_by": null
     },
     {
@@ -68502,13 +68506,15 @@
       "is_pr": true,
       "created_at": "2026-12-28T04:58:31+00:00",
       "created_by": "judelahage",
-      "closed_at": null,
+      "closed_at": "2026-12-29T18:45:45+00:00",
       "closed_by": null
     },
     {
       "number": 6012,
       "title": "Test root-anchored force-exclude when formatting a nested package",
-      "labels": [],
+      "labels": [
+        "ci: skip news"
+      ],
       "is_pr": true,
       "created_at": "2026-12-28T06:09:24+00:00",
       "created_by": "tot19",
@@ -68522,7 +68528,7 @@
       "is_pr": true,
       "created_at": "2026-12-28T12:51:02+00:00",
       "created_by": "skynetwill",
-      "closed_at": null,
+      "closed_at": "2026-12-29T17:35:05+00:00",
       "closed_by": null
     },
     {
@@ -68592,7 +68598,7 @@
       "is_pr": true,
       "created_at": "2026-12-28T16:08:25+00:00",
       "created_by": "kaushalrog",
-      "closed_at": null,
+      "closed_at": "2026-12-29T18:32:41+00:00",
       "closed_by": null
     },
     {
@@ -68624,6 +68630,116 @@
       "created_by": "pre-commit-ci[bot]",
       "closed_at": null,
       "closed_by": null
+    },
+    {
+      "number": 6024,
+      "title": "ci: add pip cache and timeout-minutes to test workflow",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-29T02:15:17+00:00",
+      "created_by": "shiftline-tw",
+      "closed_at": "2026-12-29T18:57:58+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 6025,
+      "title": "Keep short lambda defaults together when wrapping parameter annotations (preview)",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-29T02:35:49+00:00",
+      "created_by": "archit15singh",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6026,
+      "title": "Preserve the JSON indentation of Jupyter notebooks when formatting",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-29T03:28:54+00:00",
+      "created_by": "FullStraing",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6027,
+      "title": "Fix --diff patches for CRLF files",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-29T05:24:08+00:00",
+      "created_by": "medricz",
+      "closed_at": "2026-12-29T18:55:46+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 6028,
+      "title": "Distinguish changed source lines from file headers in colored diffs",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-29T05:44:47+00:00",
+      "created_by": "ViralSakdecha",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6029,
+      "title": "Validate file selection patterns before converting TOML scalars",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-29T06:44:01+00:00",
+      "created_by": "kaushalrog",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6030,
+      "title": "Format stdin when sys.stdin has no binary buffer",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-29T12:39:02+00:00",
+      "created_by": "mxl123",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6031,
+      "title": "Fix crash on `# fmt: off` after the opening parenthesis of a from import",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-29T13:34:12+00:00",
+      "created_by": "manualmapped",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6032,
+      "title": "Direct private vulnerability reports to GitHub Security Advisories",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-29T18:46:58+00:00",
+      "created_by": "JelleZijlstra",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6033,
+      "title": "Handle encoding declarations in files with bare carriage returns",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-29T21:02:08+00:00",
+      "created_by": "WongTsunhei",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6034,
+      "title": "Reduce backtracking overhead when parsing soft keywords",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-29T21:10:06+00:00",
+      "created_by": "archit15singh",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -68631,7 +68747,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-29T00:00:52+00:00",
+    "last_updated": "2026-12-29T21:41:07+00:00",
     "version": 1
   }
 }
