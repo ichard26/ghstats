@@ -179865,6 +179865,79 @@
       "created_by": "sbidoul",
       "closed_at": null,
       "closed_by": null
+    },
+    {
+      "number": 14559,
+      "title": "Stop reading wheel RECORD file",
+      "labels": [
+        "type: feature request"
+      ],
+      "is_pr": false,
+      "created_at": "2026-12-27T23:50:45+00:00",
+      "created_by": "notatallshaw",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14560,
+      "title": "Reject subdirectory fragments outside the source tree",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-28T06:41:45+00:00",
+      "created_by": "JuanWithJunJie",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14561,
+      "title": "Validate 206 resume response headers and size bounds",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-28T08:35:45+00:00",
+      "created_by": "Ronnie-32",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14562,
+      "title": "Reject Windows device and ADS script entry point names",
+      "labels": [
+        "bot:chronographer:provided",
+        "resolution: AI policy"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-28T14:06:44+00:00",
+      "created_by": "mekismekdon",
+      "closed_at": "2026-12-28T14:25:17+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 14563,
+      "title": "Use ZipInfo in unzip_file and match .whl case-insensitively in unpack_file",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-28T19:43:24+00:00",
+      "created_by": "mimikme",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14564,
+      "title": "Prefer full commit hash over matching branch or tag in git resolver",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-28T21:59:19+00:00",
+      "created_by": "sainath998",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -179872,7 +179945,7 @@
       "owner": "pypa",
       "name": "pip"
     },
-    "last_updated": "2026-12-27T19:22:25+00:00",
+    "last_updated": "2026-12-29T00:01:04+00:00",
     "version": 1
   }
 }

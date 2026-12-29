@@ -68464,6 +68464,166 @@
       "created_by": "vigneshm-builds",
       "closed_at": null,
       "closed_by": null
+    },
+    {
+      "number": 6008,
+      "title": "Crash with `--skip-magic-trailing-comma` on `a, b = await (c)`",
+      "labels": [],
+      "is_pr": false,
+      "created_at": "2026-12-27T20:56:39+00:00",
+      "created_by": "leninworld",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6009,
+      "title": "Fix crash with `--skip-magic-trailing-comma` on `a, b = await (c)`",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-27T20:56:49+00:00",
+      "created_by": "leninworld",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6010,
+      "title": "Fix multi-file diffs with one worker and a long TMPDIR",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-27T23:41:27+00:00",
+      "created_by": "34823",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6011,
+      "title": "Ignore empty BLACK_NUM_WORKERS environment variable",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-28T04:58:31+00:00",
+      "created_by": "judelahage",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6012,
+      "title": "Test root-anchored force-exclude when formatting a nested package",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-28T06:09:24+00:00",
+      "created_by": "tot19",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6013,
+      "title": "Preserve compatible-release bounds when inferring target versions",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-28T12:51:02+00:00",
+      "created_by": "skynetwill",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6014,
+      "title": "Create the Vim plugin virtualenv from the real base interpreter",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-28T12:51:23+00:00",
+      "created_by": "skynetwill",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6015,
+      "title": "A comment on a non-final element is merged into the trailing comment when the construct is collapsed",
+      "labels": [],
+      "is_pr": false,
+      "created_at": "2026-12-28T13:31:53+00:00",
+      "created_by": "Tuhin-SnapD",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6016,
+      "title": "Avoid formatting a file twice when it is also found in a directory",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-28T13:54:01+00:00",
+      "created_by": "NNFall",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6017,
+      "title": "Fix `string_processing` crash on escaped quotes in f-string replacement fields",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-28T13:55:11+00:00",
+      "created_by": "loocnguyn",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6018,
+      "title": "Fix kept parentheses in notebooks for compact code and tuples",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-28T13:55:21+00:00",
+      "created_by": "loocnguyn",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6019,
+      "title": "Keep bracketed constructs exploded when a non-final item has a comment",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-28T14:40:27+00:00",
+      "created_by": "YanivBer1",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6020,
+      "title": "Keep distinct notebook cell magic settings separate in the cache",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-28T16:08:25+00:00",
+      "created_by": "kaushalrog",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6021,
+      "title": "Reject the src key in pyproject.toml",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-28T16:20:31+00:00",
+      "created_by": "Antoniarliando1",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6022,
+      "title": "Formatting a notebook cell re-indents the whole file",
+      "labels": [],
+      "is_pr": false,
+      "created_at": "2026-12-28T20:07:52+00:00",
+      "created_by": "GharsallahDev",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6023,
+      "title": "[pre-commit.ci] pre-commit autoupdate",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-28T20:58:11+00:00",
+      "created_by": "pre-commit-ci[bot]",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -68471,7 +68631,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-27T19:22:18+00:00",
+    "last_updated": "2026-12-29T00:00:52+00:00",
     "version": 1
   }
 }
