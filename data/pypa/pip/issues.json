@@ -178643,7 +178643,7 @@
       "is_pr": true,
       "created_at": "2026-11-24T16:27:38+00:00",
       "created_by": "henryiii",
-      "closed_at": null,
+      "closed_at": "2026-12-29T22:18:30+00:00",
       "closed_by": null
     },
     {
@@ -178655,7 +178655,7 @@
       "is_pr": true,
       "created_at": "2026-11-24T16:45:25+00:00",
       "created_by": "henryiii",
-      "closed_at": null,
+      "closed_at": "2026-12-29T22:19:07+00:00",
       "closed_by": null
     },
     {
@@ -179982,12 +179982,150 @@
       "number": 14568,
       "title": "Check that wheel bytecode records the installed source path",
       "labels": [
-        "bot:chronographer:provided"
+        "bot:chronographer:provided",
+        "resolution: AI policy"
       ],
       "is_pr": true,
       "created_at": "2026-12-29T18:55:05+00:00",
       "created_by": "HaseebUllahButt",
+      "closed_at": "2026-12-30T02:45:04+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 14569,
+      "title": "Warn when another executable shadows a newly installed console script on PATH",
+      "labels": [
+        "bot:chronographer:provided",
+        "resolution: AI policy"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-30T02:23:04+00:00",
+      "created_by": "diegopo24",
+      "closed_at": "2026-12-30T02:45:36+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 14570,
+      "title": "Fix --trusted-host adapter selection for userinfo-spoofed URLs",
+      "labels": [
+        "bot:chronographer:provided",
+        "resolution: AI policy"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-30T04:17:18+00:00",
+      "created_by": "webdevsamran",
+      "closed_at": "2026-12-30T04:44:08+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 14571,
+      "title": "Warn when another executable shadows a newly installed console script on PATH",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-30T04:35:04+00:00",
+      "created_by": "diegopo24",
       "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14572,
+      "title": "Bypass a corrupt HTTP-cached wheel on the next install",
+      "labels": [
+        "bot:chronographer:provided",
+        "resolution: AI policy"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-30T05:20:20+00:00",
+      "created_by": "doldoniri",
+      "closed_at": "2026-12-30T05:22:53+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 14573,
+      "title": "Bypass a corrupt HTTP-cached wheel on the next install",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-30T05:52:32+00:00",
+      "created_by": "doldoniri",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14574,
+      "title": "Count files and sum sizes in one pass in pip cache info",
+      "labels": [
+        "bot:chronographer:provided",
+        "resolution: AI policy"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-30T08:23:02+00:00",
+      "created_by": "Bulquerque",
+      "closed_at": "2026-12-30T08:27:47+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 14575,
+      "title": "Yield the installed candidate exactly once when upgrading",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-30T09:57:31+00:00",
+      "created_by": "Arawoof06",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14576,
+      "title": "Redact credentials from requirements-file parse errors",
+      "labels": [
+        "resolution: AI policy"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-30T12:13:11+00:00",
+      "created_by": "Chaly-87",
+      "closed_at": "2026-12-30T12:13:54+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 14577,
+      "title": "Validate Content-Length and 206 Content-Range bounds in LazyZipOverHTTP",
+      "labels": [
+        "resolution: AI policy"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-30T15:20:37+00:00",
+      "created_by": "Code2Text",
+      "closed_at": "2026-12-30T15:22:33+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 14578,
+      "title": "Raise InstallationError for malformed script entry points",
+      "labels": [
+        "bot:chronographer:provided",
+        "resolution: AI policy"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-30T16:44:57+00:00",
+      "created_by": "llnzfr",
+      "closed_at": "2026-12-30T16:46:41+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 14579,
+      "title": "Raise InstallationError on malformed wheel script entry points",
+      "labels": [
+        "resolution: AI policy"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-30T17:05:55+00:00",
+      "created_by": "Anandb71",
+      "closed_at": "2026-12-30T17:07:21+00:00",
       "closed_by": null
     }
   ],
@@ -179996,7 +180134,7 @@
       "owner": "pypa",
       "name": "pip"
     },
-    "last_updated": "2026-12-29T21:41:27+00:00",
+    "last_updated": "2026-12-30T23:48:54+00:00",
     "version": 1
   }
 }

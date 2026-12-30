@@ -13754,8 +13754,8 @@
       "is_pr": false,
       "created_at": "2020-01-22T11:12:33+00:00",
       "created_by": "hwalinga",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-30T03:16:05+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 1242,
@@ -14880,8 +14880,8 @@
       "is_pr": false,
       "created_at": "2020-04-08T17:33:05+00:00",
       "created_by": "bersbersbers",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-30T03:19:04+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 1338,
@@ -32205,8 +32205,8 @@
       "is_pr": false,
       "created_at": "2022-01-11T17:17:56+00:00",
       "created_by": "isidentical",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-30T04:13:13+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 2763,
@@ -48972,8 +48972,8 @@
       "is_pr": false,
       "created_at": "2024-01-18T04:08:42+00:00",
       "created_by": "tikendraw",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-30T17:24:18+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 4157,
@@ -65898,7 +65898,7 @@
       "is_pr": true,
       "created_at": "2026-11-26T12:13:36+00:00",
       "created_by": "qianeric-backup",
-      "closed_at": null,
+      "closed_at": "2026-12-30T17:58:32+00:00",
       "closed_by": null
     },
     {
@@ -67894,7 +67894,7 @@
       "is_pr": true,
       "created_at": "2026-12-24T06:11:43+00:00",
       "created_by": "zip1337",
-      "closed_at": null,
+      "closed_at": "2026-12-30T17:38:48+00:00",
       "closed_by": null
     },
     {
@@ -68158,7 +68158,7 @@
       "is_pr": true,
       "created_at": "2026-12-25T23:25:15+00:00",
       "created_by": "neutroxium",
-      "closed_at": null,
+      "closed_at": "2026-12-30T04:49:26+00:00",
       "closed_by": null
     },
     {
@@ -68174,7 +68174,9 @@
     {
       "number": 5979,
       "title": "`required-version` specifiers accepted by the GitHub Action are rejected by Black",
-      "labels": [],
+      "labels": [
+        "S: needs discussion"
+      ],
       "is_pr": false,
       "created_at": "2026-12-26T01:00:08+00:00",
       "created_by": "OUTATlME",
@@ -68224,11 +68226,13 @@
     {
       "number": 5984,
       "title": "Accept PEP 440 version specifiers in --required-version",
-      "labels": [],
+      "labels": [
+        "S: needs discussion"
+      ],
       "is_pr": true,
       "created_at": "2026-12-26T01:48:45+00:00",
       "created_by": "cangercat",
-      "closed_at": null,
+      "closed_at": "2026-12-30T03:39:25+00:00",
       "closed_by": null
     },
     {
@@ -68238,7 +68242,7 @@
       "is_pr": true,
       "created_at": "2026-12-26T02:18:39+00:00",
       "created_by": "a1106629554-collab",
-      "closed_at": null,
+      "closed_at": "2026-12-30T04:17:09+00:00",
       "closed_by": null
     },
     {
@@ -68248,7 +68252,7 @@
       "is_pr": true,
       "created_at": "2026-12-26T02:51:13+00:00",
       "created_by": "yuvrajtiwary-bitmesraece",
-      "closed_at": null,
+      "closed_at": "2026-12-30T04:08:40+00:00",
       "closed_by": null
     },
     {
@@ -68330,7 +68334,7 @@
       "is_pr": true,
       "created_at": "2026-12-26T08:18:08+00:00",
       "created_by": "garvit-pandia",
-      "closed_at": null,
+      "closed_at": "2026-12-30T04:13:28+00:00",
       "closed_by": null
     },
     {
@@ -68350,7 +68354,7 @@
       "is_pr": true,
       "created_at": "2026-12-26T08:34:33+00:00",
       "created_by": "garvit-pandia",
-      "closed_at": null,
+      "closed_at": "2026-12-30T17:57:30+00:00",
       "closed_by": null
     },
     {
@@ -68436,7 +68440,7 @@
       "is_pr": true,
       "created_at": "2026-12-27T00:25:10+00:00",
       "created_by": "0xtoward",
-      "closed_at": null,
+      "closed_at": "2026-12-30T03:53:17+00:00",
       "closed_by": null
     },
     {
@@ -68466,7 +68470,7 @@
       "is_pr": true,
       "created_at": "2026-12-27T10:41:47+00:00",
       "created_by": "vigneshm-builds",
-      "closed_at": null,
+      "closed_at": "2026-12-30T04:49:55+00:00",
       "closed_by": null
     },
     {
@@ -68476,8 +68480,8 @@
       "is_pr": false,
       "created_at": "2026-12-27T20:56:39+00:00",
       "created_by": "leninworld",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-30T01:19:30+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 6009,
@@ -68486,7 +68490,7 @@
       "is_pr": true,
       "created_at": "2026-12-27T20:56:49+00:00",
       "created_by": "leninworld",
-      "closed_at": null,
+      "closed_at": "2026-12-30T01:19:29+00:00",
       "closed_by": null
     },
     {
@@ -68496,7 +68500,7 @@
       "is_pr": true,
       "created_at": "2026-12-27T23:41:27+00:00",
       "created_by": "34823",
-      "closed_at": null,
+      "closed_at": "2026-12-30T01:25:00+00:00",
       "closed_by": null
     },
     {
@@ -68578,7 +68582,7 @@
       "is_pr": true,
       "created_at": "2026-12-28T13:55:21+00:00",
       "created_by": "loocnguyn",
-      "closed_at": null,
+      "closed_at": "2026-12-30T04:09:47+00:00",
       "closed_by": null
     },
     {
@@ -68608,7 +68612,7 @@
       "is_pr": true,
       "created_at": "2026-12-28T16:20:31+00:00",
       "created_by": "Antoniarliando1",
-      "closed_at": null,
+      "closed_at": "2026-12-30T03:46:40+00:00",
       "closed_by": null
     },
     {
@@ -68618,8 +68622,8 @@
       "is_pr": false,
       "created_at": "2026-12-28T20:07:52+00:00",
       "created_by": "GharsallahDev",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-30T04:35:53+00:00",
+      "closed_by": "cobaltt7"
     },
     {
       "number": 6023,
@@ -68658,7 +68662,7 @@
       "is_pr": true,
       "created_at": "2026-12-29T03:28:54+00:00",
       "created_by": "FullStraing",
-      "closed_at": null,
+      "closed_at": "2026-12-30T04:35:52+00:00",
       "closed_by": null
     },
     {
@@ -68678,7 +68682,7 @@
       "is_pr": true,
       "created_at": "2026-12-29T05:44:47+00:00",
       "created_by": "ViralSakdecha",
-      "closed_at": null,
+      "closed_at": "2026-12-30T03:09:36+00:00",
       "closed_by": null
     },
     {
@@ -68688,7 +68692,7 @@
       "is_pr": true,
       "created_at": "2026-12-29T06:44:01+00:00",
       "created_by": "kaushalrog",
-      "closed_at": null,
+      "closed_at": "2026-12-30T03:09:26+00:00",
       "closed_by": null
     },
     {
@@ -68698,7 +68702,7 @@
       "is_pr": true,
       "created_at": "2026-12-29T12:39:02+00:00",
       "created_by": "mxl123",
-      "closed_at": null,
+      "closed_at": "2026-12-30T02:03:25+00:00",
       "closed_by": null
     },
     {
@@ -68738,6 +68742,326 @@
       "is_pr": true,
       "created_at": "2026-12-29T21:10:06+00:00",
       "created_by": "archit15singh",
+      "closed_at": "2026-12-30T04:13:12+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 6035,
+      "title": "Fix `--show-files` crash on file names the output encoding lacks",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T00:18:30+00:00",
+      "created_by": "DaThickBoy",
+      "closed_at": "2026-12-30T01:19:39+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 6036,
+      "title": "Add blank line before indentation decrease in preview style",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T00:50:18+00:00",
+      "created_by": "shanayaj77",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6037,
+      "title": "Fix crash on comments after a lambda and in a later element of a collection",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T01:24:33+00:00",
+      "created_by": "victor-studios",
+      "closed_at": "2026-12-30T04:49:27+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 6038,
+      "title": "Handle truncated HTTP error responses in blackd-format",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T01:47:17+00:00",
+      "created_by": "Kuang-xianxin",
+      "closed_at": "2026-12-30T03:09:46+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 6039,
+      "title": "Split long global/nonlocal statements with backslash continuations",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T02:35:20+00:00",
+      "created_by": "shanayaj77",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6040,
+      "title": "Format long collection binops symmetrically even when operands need internal splits",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T02:42:10+00:00",
+      "created_by": "shanayaj77",
+      "closed_at": "2026-12-30T03:13:32+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 6041,
+      "title": "Stabilize keep_commented_expressions_together",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T02:42:31+00:00",
+      "created_by": "shanayaj77",
+      "closed_at": "2026-12-30T03:17:51+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 6042,
+      "title": "Avoid wrapping unbreakable right-hand side expressions in parentheses",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T02:42:43+00:00",
+      "created_by": "shanayaj77",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6043,
+      "title": "Split lines ending in a unary power expression like other operators",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T02:42:58+00:00",
+      "created_by": "shanayaj77",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6044,
+      "title": "Split comparisons starting with a call on the call's brackets in preview style (#1840)",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T02:46:11+00:00",
+      "created_by": "shanayaj77",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6045,
+      "title": "Skip notebook cells with a lone surrogate in their source",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T03:06:18+00:00",
+      "created_by": "Bembaby",
+      "closed_at": "2026-12-30T03:21:44+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 6046,
+      "title": "Align the closing quotes of docstrings with doctests again",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T04:17:45+00:00",
+      "created_by": "yuvrajtiwary-bitmesraece",
+      "closed_at": "2026-12-30T05:11:40+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 6047,
+      "title": "Bump peter-evans/create-or-update-comment from 5.0.0 to 5.0.1",
+      "labels": [
+        "C: dependencies",
+        "ci: skip news",
+        "C: maintenance"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-30T06:31:57+00:00",
+      "created_by": "dependabot[bot]",
+      "closed_at": "2026-12-30T17:23:24+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 6048,
+      "title": "Bump peter-evans/find-comment from 4.0.0 to 4.0.1",
+      "labels": [
+        "C: dependencies",
+        "ci: skip news",
+        "C: maintenance"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-30T06:32:02+00:00",
+      "created_by": "dependabot[bot]",
+      "closed_at": "2026-12-30T17:23:43+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 6049,
+      "title": "Fix parsing of unpacked expressions in generators and dict comprehensions (PEP 798)",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T07:06:21+00:00",
+      "created_by": "iskhakovzak",
+      "closed_at": "2026-12-30T17:57:06+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 6050,
+      "title": "Clarify the GitHub Action check and formatting modes",
+      "labels": [
+        "ci: skip news"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-30T07:40:02+00:00",
+      "created_by": "bipin-thapa01",
+      "closed_at": "2026-12-30T17:34:54+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 6051,
+      "title": "Fix crash on a comment in redundant parentheses around an assignment target",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T07:56:38+00:00",
+      "created_by": "victor-studios",
+      "closed_at": "2026-12-30T22:33:29+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 6052,
+      "title": "Preserve edits saved while Black formats a file",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T08:03:07+00:00",
+      "created_by": "orxanmammadov",
+      "closed_at": "2026-12-30T17:41:40+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 6053,
+      "title": "Fix preview crash with multiple multiline comparison operands",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T13:21:49+00:00",
+      "created_by": "ansh1325",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6054,
+      "title": "Don't cache files that were edited while Black was running",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T13:29:24+00:00",
+      "created_by": "Mort1d",
+      "closed_at": "2026-12-30T21:03:02+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 6055,
+      "title": "Fix preview crash with multiple multiline comparison operands",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T16:44:57+00:00",
+      "created_by": "llnzfr",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6056,
+      "title": "Reduce peak memory in the AST safety check by sharing structural lines",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T17:00:21+00:00",
+      "created_by": "archit15singh",
+      "closed_at": "2026-12-30T18:07:28+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 6057,
+      "title": "Fix crash and changed code with # fmt: skip on a bracket inside a one-liner suite",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T18:05:31+00:00",
+      "created_by": "Timtr1x",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6058,
+      "title": "Fix `--skip-magic-trailing-comma` crash on `a[0], b = await (c)`",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T20:17:10+00:00",
+      "created_by": "Malekhalifa",
+      "closed_at": "2026-12-30T21:11:39+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 6059,
+      "title": "Split a comparison at the comparator before splitting an implicit string concatenation",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T20:29:49+00:00",
+      "created_by": "shanayaj77",
+      "closed_at": "2026-12-30T20:51:22+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 6060,
+      "title": "Remove redundant parentheses around tuples in unpacking assignments and returns",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T20:34:06+00:00",
+      "created_by": "shanayaj77",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6061,
+      "title": "Fix `--skip-magic-trailing-comma` crash on a comment between an only item in parentheses and its comma",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T20:46:57+00:00",
+      "created_by": "ragurajakrishnan15",
+      "closed_at": "2026-12-30T21:08:12+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 6062,
+      "title": "Fix `--skip-magic-trailing-comma` crash when `await (` is one column too long",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T21:25:18+00:00",
+      "created_by": "Malekhalifa",
+      "closed_at": "2026-12-30T21:43:40+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 6063,
+      "title": "Fix crash on `# type: ignore` comments before consecutive brackets",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T21:50:06+00:00",
+      "created_by": "Malekhalifa",
+      "closed_at": "2026-12-30T22:09:50+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 6064,
+      "title": "Support ranges in the Vim plugin's `:Black` command",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T22:29:57+00:00",
+      "created_by": "Malekhalifa",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6065,
+      "title": "Warn about wrongly typed values in `pyproject.toml`",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2026-12-30T23:01:32+00:00",
+      "created_by": "AmanSreejesh",
       "closed_at": null,
       "closed_by": null
     }
@@ -68747,7 +69071,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-29T21:41:07+00:00",
+    "last_updated": "2026-12-30T23:48:28+00:00",
     "version": 1
   }
 }
