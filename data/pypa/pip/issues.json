@@ -35724,8 +35724,8 @@
       "is_pr": false,
       "created_at": "2015-06-12T20:38:11+00:00",
       "created_by": "dstufft",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2027-01-01T19:04:29+00:00",
+      "closed_by": "ichard26"
     },
     {
       "number": 2906,
@@ -60190,8 +60190,8 @@
       "is_pr": false,
       "created_at": "2017-11-10T20:44:56+00:00",
       "created_by": "pfmoore",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2027-01-01T19:03:20+00:00",
+      "closed_by": "ichard26"
     },
     {
       "number": 4854,
@@ -61895,8 +61895,10 @@
       "number": 4979,
       "title": "Support HTTP/2",
       "labels": [
-        "state: needs discussion",
-        "type: feature request"
+        "state: blocked",
+        "project: vendored dependency",
+        "type: feature request",
+        "C: network connectivity"
       ],
       "is_pr": false,
       "created_at": "2018-01-20T15:30:22+00:00",
@@ -134983,8 +134985,8 @@
       "is_pr": false,
       "created_at": "2022-01-30T12:28:44+00:00",
       "created_by": "pradyunsg",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2027-01-01T19:36:47+00:00",
+      "closed_by": "ichard26"
     },
     {
       "number": 10844,
@@ -146646,14 +146648,14 @@
       "title": "Allow an environment variable override for setting the GLIBC version when building on linux",
       "labels": [
         "state: needs discussion",
-        "S: awaiting response",
-        "type: feature request"
+        "type: feature request",
+        "resolution: no action"
       ],
       "is_pr": false,
       "created_at": "2023-03-02T19:51:55+00:00",
       "created_by": "pritz2",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2027-01-01T19:13:50+00:00",
+      "closed_by": "ichard26"
     },
     {
       "number": 11831,
@@ -176785,8 +176787,8 @@
       "is_pr": false,
       "created_at": "2026-09-06T03:27:03+00:00",
       "created_by": "JiarongGuo",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2027-01-01T19:06:28+00:00",
+      "closed_by": "ichard26"
     },
     {
       "number": 14301,
@@ -177644,7 +177646,8 @@
       "title": "Switch to using truststore only by default (currently mixed certifi + truststore)",
       "labels": [
         "type: security",
-        "type: feature request"
+        "kind: backwards incompatible",
+        "C: network connectivity"
       ],
       "is_pr": false,
       "created_at": "2026-10-20T15:38:31+00:00",
@@ -177732,7 +177735,7 @@
       "is_pr": true,
       "created_at": "2026-10-21T21:54:22+00:00",
       "created_by": "aryanbarde80",
-      "closed_at": null,
+      "closed_at": "2027-01-01T19:36:46+00:00",
       "closed_by": null
     },
     {
@@ -177827,7 +177830,7 @@
       "is_pr": true,
       "created_at": "2026-10-23T15:57:55+00:00",
       "created_by": "yagruda",
-      "closed_at": null,
+      "closed_at": "2027-01-01T16:34:38+00:00",
       "closed_by": null
     },
     {
@@ -178335,8 +178338,8 @@
       "is_pr": false,
       "created_at": "2026-11-08T07:53:55+00:00",
       "created_by": "mattip",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-31T22:39:53+00:00",
+      "closed_by": "ichard26"
     },
     {
       "number": 14432,
@@ -178427,14 +178430,15 @@
     },
     {
       "number": 14439,
-      "title": "Clarify that hash-checking mode does not cover build dependencies",
+      "title": "Clarify that hash-checking mode does not cover build deps",
       "labels": [
+        "skip news",
         "bot:chronographer:provided"
       ],
       "is_pr": true,
       "created_at": "2026-11-16T11:14:26+00:00",
       "created_by": "imryanthedev",
-      "closed_at": null,
+      "closed_at": "2026-12-31T22:46:31+00:00",
       "closed_by": null
     },
     {
@@ -178446,7 +178450,7 @@
       "is_pr": true,
       "created_at": "2026-11-17T04:30:20+00:00",
       "created_by": "notatallshaw",
-      "closed_at": null,
+      "closed_at": "2026-12-31T22:40:10+00:00",
       "closed_by": null
     },
     {
@@ -178631,7 +178635,7 @@
       "is_pr": true,
       "created_at": "2026-11-24T16:16:54+00:00",
       "created_by": "henryiii",
-      "closed_at": null,
+      "closed_at": "2026-12-31T22:53:44+00:00",
       "closed_by": null
     },
     {
@@ -178687,8 +178691,8 @@
       "is_pr": false,
       "created_at": "2026-11-25T16:54:24+00:00",
       "created_by": "trackoor",
-      "closed_at": null,
-      "closed_by": null
+      "closed_at": "2026-12-31T23:13:57+00:00",
+      "closed_by": "ichard26"
     },
     {
       "number": 14461,
@@ -178846,7 +178850,7 @@
       "is_pr": true,
       "created_at": "2026-11-30T05:23:08+00:00",
       "created_by": "notatallshaw",
-      "closed_at": null,
+      "closed_at": "2027-01-01T18:28:50+00:00",
       "closed_by": null
     },
     {
@@ -178882,7 +178886,7 @@
       "is_pr": true,
       "created_at": "2026-11-30T10:57:36+00:00",
       "created_by": "tamaki0575-cloud",
-      "closed_at": null,
+      "closed_at": "2026-12-31T23:13:56+00:00",
       "closed_by": null
     },
     {
@@ -179834,7 +179838,7 @@
       "is_pr": true,
       "created_at": "2026-12-26T18:26:29+00:00",
       "created_by": "ichard26",
-      "closed_at": null,
+      "closed_at": "2026-12-31T22:39:52+00:00",
       "closed_by": null
     },
     {
@@ -179931,7 +179935,7 @@
       "is_pr": true,
       "created_at": "2026-12-28T19:43:24+00:00",
       "created_by": "mimikme",
-      "closed_at": null,
+      "closed_at": "2026-12-31T23:01:27+00:00",
       "closed_by": null
     },
     {
@@ -180188,6 +180192,41 @@
       "created_by": "maro114510",
       "closed_at": null,
       "closed_by": null
+    },
+    {
+      "number": 14585,
+      "title": "Use zipinfo during unpacking for consistency",
+      "labels": [
+        "skip news",
+        "skip PR template check"
+      ],
+      "is_pr": true,
+      "created_at": "2026-12-31T23:06:57+00:00",
+      "created_by": "ichard26",
+      "closed_at": "2026-12-31T23:26:55+00:00",
+      "closed_by": null
+    },
+    {
+      "number": 14586,
+      "title": "Document pip install --target --upgrade replacement behavior",
+      "labels": [
+        "bot:chronographer:provided"
+      ],
+      "is_pr": true,
+      "created_at": "2027-01-01T14:07:29+00:00",
+      "created_by": "zmmartins",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 14587,
+      "title": "remark: The pypi page of pip READM.RST, doesn't render like a proper `README.RST` anymore",
+      "labels": [],
+      "is_pr": false,
+      "created_at": "2027-01-01T20:17:10+00:00",
+      "created_by": "stonebig",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -180195,7 +180234,7 @@
       "owner": "pypa",
       "name": "pip"
     },
-    "last_updated": "2026-12-31T21:09:34+00:00",
+    "last_updated": "2027-01-01T21:32:25+00:00",
     "version": 1
   }
 }

@@ -69174,6 +69174,194 @@
       "created_by": "loserdzp",
       "closed_at": null,
       "closed_by": null
+    },
+    {
+      "number": 6099,
+      "title": "Speed up finding files in large projects",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2027-01-01T03:12:20+00:00",
+      "created_by": "kjhq",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6100,
+      "title": "Release parse trees after rendering",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2027-01-01T05:28:51+00:00",
+      "created_by": "ilyas-mallah",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6101,
+      "title": "Bump peter-evans/create-or-update-comment from 5.0.1 to 5.0.2",
+      "labels": [
+        "C: dependencies",
+        "ci: skip news",
+        "C: maintenance"
+      ],
+      "is_pr": true,
+      "created_at": "2027-01-01T06:55:01+00:00",
+      "created_by": "dependabot[bot]",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6102,
+      "title": "Bump zizmorcore/zizmor-action from 0.9.2 to 0.10.0",
+      "labels": [
+        "C: dependencies",
+        "ci: skip news",
+        "C: maintenance"
+      ],
+      "is_pr": true,
+      "created_at": "2027-01-01T06:55:08+00:00",
+      "created_by": "dependabot[bot]",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6103,
+      "title": "Echo the original input when Black cannot decode stdin",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2027-01-01T10:58:22+00:00",
+      "created_by": "karthikodes",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6104,
+      "title": "Preserve code cell line endings in diffs of CRLF notebooks",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2027-01-01T11:01:26+00:00",
+      "created_by": "rajvveer",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6105,
+      "title": "Skip cells without a cell type in Jupyter notebook diffs",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2027-01-01T11:40:16+00:00",
+      "created_by": "abaaba360",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6106,
+      "title": "Avoid formatting a file twice when its relative path contains ..",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2027-01-01T11:58:31+00:00",
+      "created_by": "NNFall",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6107,
+      "title": "Deduplicate relative and absolute paths in blackd-format",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2027-01-01T13:41:32+00:00",
+      "created_by": "removespread",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6108,
+      "title": "Fix crash on a with header hidden by # fmt: skip with an as clause",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2027-01-01T14:06:46+00:00",
+      "created_by": "kali-37",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6109,
+      "title": "Vim plugin ignores target-version from pyproject.toml, so :Black formats differently from black",
+      "labels": [],
+      "is_pr": false,
+      "created_at": "2027-01-01T14:58:22+00:00",
+      "created_by": "nickboy",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6110,
+      "title": "Use the target versions from pyproject.toml in the Vim plugin",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2027-01-01T14:58:27+00:00",
+      "created_by": "nickboy",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6111,
+      "title": "Fix --verbose crash when the user home directory is unavailable",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2027-01-01T16:18:46+00:00",
+      "created_by": "kaustubh-dot",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6112,
+      "title": "Fix string_processing crash on a comment between a long string and an operator",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2027-01-01T17:06:07+00:00",
+      "created_by": "Rishabhs343",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6113,
+      "title": "Keep binary operators with left operand before calls under --preview",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2027-01-01T17:33:10+00:00",
+      "created_by": "sahil-talsaniya",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6114,
+      "title": "Preserve CRLF in notebook cells starting with IPython magics",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2027-01-01T17:43:16+00:00",
+      "created_by": "zyb0618",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6115,
+      "title": "Fix crash on a `type: ignore` on an operand and its operator before a comment",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2027-01-01T19:51:16+00:00",
+      "created_by": "prajithmalepati",
+      "closed_at": null,
+      "closed_by": null
+    },
+    {
+      "number": 6116,
+      "title": "Do not parse files twice with the same grammar",
+      "labels": [],
+      "is_pr": true,
+      "created_at": "2027-01-01T20:41:51+00:00",
+      "created_by": "itsdanielyc",
+      "closed_at": null,
+      "closed_by": null
     }
   ],
   "record": {
@@ -69181,7 +69369,7 @@
       "owner": "psf",
       "name": "black"
     },
-    "last_updated": "2026-12-31T21:09:25+00:00",
+    "last_updated": "2027-01-01T21:32:09+00:00",
     "version": 1
   }
 }
